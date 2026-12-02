@@ -33,7 +33,12 @@ schema dump drift_schemas/ + SchemaVerifier test · encryption test (wrong/no ke
 - [x] done
 
 ## Phase 5 — Onboarding + consent + Home + week cards + warning signs (S1–S8)
-- [ ] done
+Plan: bootstrap (keystore → SQLCipher DB → preloaded content) · router with onboarding redirect ·
+6-step onboarding (language, privacy, consent, LMP/EDD validation, profile with 'why', history) ·
+Home per slide 6 · week cards per PDF layout (41–42 clamp, S4 block) · warning signs (3 lists, call
+108/contacts, S4, helpline) · settings (language, contacts) · demo seed Meera wk24 · widget + golden tests.
+No device: visual check via goldens (home/week24/warning_signs).
+- [x] done
 
 ## Phase 6 — ANC calendar + reminders engine + notifications
 - [ ] done

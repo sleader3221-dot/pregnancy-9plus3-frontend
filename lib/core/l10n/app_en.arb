@@ -48,5 +48,288 @@
         "type": "String"
       }
     }
+  },
+  "languageNameEn": "English",
+  "languageNameKn": "ಕನ್ನಡ",
+  "languageNameHi": "हिन्दी",
+  "languageNameUr": "اردو",
+  "onbLanguageTitle": "Choose your language",
+  "onbLanguageBody": "You can change this later in Settings.",
+  "onbPrivacyTitle": "Your privacy",
+  "onbPrivacyBody": "9+3 Care keeps your information only on this phone, locked with encryption. Nothing is sent to the internet. You can see, export or delete everything at any time from the Privacy centre.",
+  "onbPrivacyPoint1": "We ask only for what helps your care, and explain why.",
+  "onbPrivacyPoint2": "The app informs, reminds and records. It does not diagnose or prescribe.",
+  "onbPrivacyPoint3": "In an emergency, do not wait for the app: go to the hospital or call.",
+  "onbConsentTitle": "Your consent",
+  "onbConsentBody": "Choose what the app may do. You can change this any time.",
+  "consentCoreTitle": "Store my care information on this phone",
+  "consentCoreBody": "Needed to show your pregnancy week, visits and records.",
+  "consentRemindersTitle": "Send me reminders",
+  "consentRemindersBody": "Visit, vaccine and check-in reminders. You control how many.",
+  "consentRequired": "This is needed to use the app.",
+  "onbDatesTitle": "Your pregnancy dates",
+  "onbDatesBody": "Enter the first day of your last period (LMP), or the due date your doctor or nurse gave you. A clinician's date is always used first.",
+  "lmpLabel": "First day of last period (LMP)",
+  "eddClinicianLabel": "Due date from doctor/nurse (EDD)",
+  "selectDate": "Select date",
+  "changeDate": "Change",
+  "clearDate": "Clear",
+  "datesWhy": "Why we ask: to show your pregnancy week and remind you about check-ups.",
+  "dateErrorFuture": "This date is in the future. Please check it.",
+  "dateErrorTooOld": "This date is more than 44 weeks ago. Please check it, or ask your health worker.",
+  "dateErrorTooFar": "This due date is more than 40 weeks away. Please check it.",
+  "datesRequired": "Please enter your LMP or your due date.",
+  "onbProfileTitle": "About you",
+  "nameLabel": "Your name",
+  "nameWhy": "Used only to greet you in the app.",
+  "nameRequired": "Please enter a name.",
+  "ageLabel": "Age in years (optional)",
+  "ageWhy": "Helps you and your health worker read your records.",
+  "ageInvalid": "Please enter an age between 10 and 60.",
+  "districtLabel": "District (optional)",
+  "districtWhy": "Some vaccines (like JE) depend on your district.",
+  "stateLabel": "State (optional)",
+  "phoneLabel": "Phone number (optional)",
+  "phoneWhy": "Only stored on this phone. Not needed to use the app.",
+  "onbHistoryTitle": "Medical history (optional)",
+  "onbHistoryBody": "You can skip this. It helps you keep notes to show your clinician.",
+  "historyConditions": "Health conditions",
+  "historyAllergies": "Allergies",
+  "historyMedicines": "Medicines you take (as prescribed)",
+  "historyComplications": "Problems in earlier pregnancies",
+  "gravidaLabel": "Number of pregnancies including this one (optional)",
+  "startJourney": "Start my care journey",
+  "next": "Next",
+  "back": "Back",
+  "skip": "Skip",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "add": "Add",
+  "close": "Close",
+  "done": "Done",
+  "stepOf": "Step {current} of {total}",
+  "@stepOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "greeting": "Hello, {name}",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "pregnancyJourney": "Pregnancy journey",
+  "weekTrimester": "Week {week} • {trimester}",
+  "@weekTrimester": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      },
+      "trimester": {
+        "type": "String"
+      }
+    }
+  },
+  "trimester1": "1st trimester",
+  "trimester2": "2nd trimester",
+  "trimester3": "3rd trimester",
+  "gestationalAge": "{weeks}w {days}d pregnant",
+  "@gestationalAge": {
+    "placeholders": {
+      "weeks": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "dueDate": "Due date: {date}",
+  "@dueDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "eddSourceLmp": "Calculated from your LMP",
+  "eddSourceClinician": "Confirmed by your clinician",
+  "nextVisit": "Next visit",
+  "noVisitPlanned": "No visit planned yet",
+  "addVisitHint": "Add the date your clinic gave you",
+  "visitInDays": "{type} • {days, plural, =0{today} =1{tomorrow} other{in {days} days}}",
+  "@visitInDays": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "today": "Today",
+  "todayItems": "Hydration • Mood check • Rest",
+  "quickAccess": "Quick access",
+  "myHealth": "My health",
+  "baby": "Baby",
+  "remindersTitle": "Reminders",
+  "thisWeek": "This week",
+  "openWeek": "Read this week",
+  "weekTitle": "Week {week}",
+  "@weekTitle": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "weekOf40": "Week {week} of 40",
+  "@weekOf40": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "stageEarly": "Early pregnancy",
+  "stageMiddle": "Middle pregnancy",
+  "stageLate": "Late pregnancy",
+  "cardBaby": "Baby this week",
+  "cardBody": "Your body",
+  "cardEat": "Eat well",
+  "cardAppointments": "Appointments",
+  "cardHabit": "Healthy habit",
+  "cardMovements": "Movements",
+  "cardWarning": "Warning signs",
+  "cardReassurance": "A reassuring reminder",
+  "cardMyth": "Myth or fact?",
+  "previousWeek": "Previous week",
+  "nextWeek": "Next week",
+  "pastDueBanner": "Past your due date — follow your hospital's plan.",
+  "contactMaternityUnit": "Contact your maternity unit",
+  "contactMaternityUnitBody": "You are more than 42 weeks pregnant by these dates. Please contact your maternity unit today.",
+  "tipsForEveryWeek": "Helpful tips for every week",
+  "aboutWeeks": "How pregnancy weeks are counted",
+  "showWarningSigns": "Show all warning signs",
+  "warningListPregnancy": "Pregnancy",
+  "warningListPostnatal": "Mother after birth",
+  "warningListNewborn": "Baby / child",
+  "callEmergency": "Call emergency {number}",
+  "@callEmergency": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "yourContacts": "Your emergency contacts",
+  "addEmergencyContact": "Add emergency contact",
+  "contactLabel": "Name or relation",
+  "contactPhone": "Phone number",
+  "contactPrimary": "Main contact",
+  "phoneInvalid": "Please enter a valid phone number.",
+  "mentalHealthHelp": "If you have these thoughts or feel unable to cope, you are not alone. Talk to someone now.",
+  "callHelpline": "Call helpline {number}",
+  "@callHelpline": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "movementAlert": "If movements are less than usual, stopped or changed, contact your maternity unit immediately. Do not wait until the next day.",
+  "callFailed": "Could not start the call. Please dial the number yourself.",
+  "settingsTitle": "Settings",
+  "languageSetting": "Language",
+  "menu": "Menu",
+  "loading": "Loading…",
+  "notSet": "Not set",
+  "visitTypeAnc": "ANC appointment",
+  "visitTypePnc": "Postnatal check (PNC)",
+  "visitTypeTest": "Test",
+  "visitTypeScan": "Scan",
+  "visitTypeOther": "Other visit",
+  "ageDays": "{count, plural, =1{1 day} other{{count} days}}",
+  "@ageDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ageWeeks": "{count, plural, =1{1 week} other{{count} weeks}}",
+  "@ageWeeks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ageMonths": "{count, plural, =1{1 month} other{{count} months}}",
+  "@ageMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ageYearsMonths": "{years, plural, =1{1 year} other{{years} years}} {months, plural, =0{} =1{1 month} other{{months} months}}",
+  "@ageYearsMonths": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      },
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "childStageTitle": "{name} • {age}",
+  "@childStageTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "age": {
+        "type": "String"
+      }
+    }
+  },
+  "correctedAge": "Corrected age: {age} (born early; used for growth and milestones)",
+  "@correctedAge": {
+    "placeholders": {
+      "age": {
+        "type": "String"
+      }
+    }
+  },
+  "childJourney": "Child journey",
+  "journeyComplete": "3rd birthday reached — the care journey summary is ready.",
+  "mythLine": "Myth: {text}",
+  "@mythLine": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "factLine": "Fact: {text}",
+  "@factLine": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
   }
 }

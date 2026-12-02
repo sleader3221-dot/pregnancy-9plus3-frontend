@@ -20,3 +20,8 @@
 8. **UIP schema: months as well as days** — doses due "at 9 months" use `dueAgeMonths`/`windowEndMonths`
    (calendar months via `LocalDate.addMonths`) instead of an approximate day count. Day fields still work.
 9. **All content preloaded at start-up** (`ContentCatalog`) so warning signs render on the first frame.
+10. **Trimester by displayed week** — SPEC 7.1 says "by PDF headings": displayed week 14 (GA 13w0d–13w6d) is
+    2nd trimester, displayed week 28 (GA 27w0d–27w6d) is 3rd. This is one week earlier than the
+    completed-weeks convention; flagged in CLINICAL_REVIEW.md for confirmation.
+11. **"After 42w 0d"** is implemented as GA ≥ 294 days (the card shows from 42w 0d — the safer reading).
+12. **Seizures** added to the pregnancy warning list from SPEC 8.2 / deck slide 12 (not on PDF p.43).

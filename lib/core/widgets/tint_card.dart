@@ -9,7 +9,7 @@ class TintCard extends StatelessWidget {
   const TintCard({
     super.key,
     required this.overline,
-    required this.title,
+    this.title,
     required this.color,
     this.body,
     this.icon,
@@ -19,7 +19,7 @@ class TintCard extends StatelessWidget {
   });
 
   final String overline;
-  final String title;
+  final String? title;
   final Color color;
   final String? body;
   final IconData? icon;
@@ -50,13 +50,15 @@ class TintCard extends StatelessWidget {
                     color: semantic.overlineOnStage,
                   ),
                 ),
-                const SizedBox(height: AppSpacing.xs),
-                Text(
-                  title,
-                  style: theme.textTheme.titleMedium?.copyWith(
-                    color: semantic.onStage,
+                if (title != null && title!.isNotEmpty) ...[
+                  const SizedBox(height: AppSpacing.xs),
+                  Text(
+                    title!,
+                    style: theme.textTheme.titleMedium?.copyWith(
+                      color: semantic.onStage,
+                    ),
                   ),
-                ),
+                ],
                 if (body != null) ...[
                   const SizedBox(height: AppSpacing.xs),
                   Text(

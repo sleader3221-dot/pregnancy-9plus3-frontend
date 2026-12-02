@@ -93,4 +93,515 @@ class AppLocalizationsKn extends AppLocalizations {
   String callContact(String name) {
     return 'Call $name';
   }
+
+  @override
+  String get languageNameEn => 'English';
+
+  @override
+  String get languageNameKn => 'ಕನ್ನಡ';
+
+  @override
+  String get languageNameHi => 'हिन्दी';
+
+  @override
+  String get languageNameUr => 'اردو';
+
+  @override
+  String get onbLanguageTitle => 'Choose your language';
+
+  @override
+  String get onbLanguageBody => 'You can change this later in Settings.';
+
+  @override
+  String get onbPrivacyTitle => 'Your privacy';
+
+  @override
+  String get onbPrivacyBody =>
+      '9+3 Care keeps your information only on this phone, locked with encryption. Nothing is sent to the internet. You can see, export or delete everything at any time from the Privacy centre.';
+
+  @override
+  String get onbPrivacyPoint1 =>
+      'We ask only for what helps your care, and explain why.';
+
+  @override
+  String get onbPrivacyPoint2 =>
+      'The app informs, reminds and records. It does not diagnose or prescribe.';
+
+  @override
+  String get onbPrivacyPoint3 =>
+      'In an emergency, do not wait for the app: go to the hospital or call.';
+
+  @override
+  String get onbConsentTitle => 'Your consent';
+
+  @override
+  String get onbConsentBody =>
+      'Choose what the app may do. You can change this any time.';
+
+  @override
+  String get consentCoreTitle => 'Store my care information on this phone';
+
+  @override
+  String get consentCoreBody =>
+      'Needed to show your pregnancy week, visits and records.';
+
+  @override
+  String get consentRemindersTitle => 'Send me reminders';
+
+  @override
+  String get consentRemindersBody =>
+      'Visit, vaccine and check-in reminders. You control how many.';
+
+  @override
+  String get consentRequired => 'This is needed to use the app.';
+
+  @override
+  String get onbDatesTitle => 'Your pregnancy dates';
+
+  @override
+  String get onbDatesBody =>
+      'Enter the first day of your last period (LMP), or the due date your doctor or nurse gave you. A clinician\'s date is always used first.';
+
+  @override
+  String get lmpLabel => 'First day of last period (LMP)';
+
+  @override
+  String get eddClinicianLabel => 'Due date from doctor/nurse (EDD)';
+
+  @override
+  String get selectDate => 'Select date';
+
+  @override
+  String get changeDate => 'Change';
+
+  @override
+  String get clearDate => 'Clear';
+
+  @override
+  String get datesWhy =>
+      'Why we ask: to show your pregnancy week and remind you about check-ups.';
+
+  @override
+  String get dateErrorFuture => 'This date is in the future. Please check it.';
+
+  @override
+  String get dateErrorTooOld =>
+      'This date is more than 44 weeks ago. Please check it, or ask your health worker.';
+
+  @override
+  String get dateErrorTooFar =>
+      'This due date is more than 40 weeks away. Please check it.';
+
+  @override
+  String get datesRequired => 'Please enter your LMP or your due date.';
+
+  @override
+  String get onbProfileTitle => 'About you';
+
+  @override
+  String get nameLabel => 'Your name';
+
+  @override
+  String get nameWhy => 'Used only to greet you in the app.';
+
+  @override
+  String get nameRequired => 'Please enter a name.';
+
+  @override
+  String get ageLabel => 'Age in years (optional)';
+
+  @override
+  String get ageWhy => 'Helps you and your health worker read your records.';
+
+  @override
+  String get ageInvalid => 'Please enter an age between 10 and 60.';
+
+  @override
+  String get districtLabel => 'District (optional)';
+
+  @override
+  String get districtWhy => 'Some vaccines (like JE) depend on your district.';
+
+  @override
+  String get stateLabel => 'State (optional)';
+
+  @override
+  String get phoneLabel => 'Phone number (optional)';
+
+  @override
+  String get phoneWhy =>
+      'Only stored on this phone. Not needed to use the app.';
+
+  @override
+  String get onbHistoryTitle => 'Medical history (optional)';
+
+  @override
+  String get onbHistoryBody =>
+      'You can skip this. It helps you keep notes to show your clinician.';
+
+  @override
+  String get historyConditions => 'Health conditions';
+
+  @override
+  String get historyAllergies => 'Allergies';
+
+  @override
+  String get historyMedicines => 'Medicines you take (as prescribed)';
+
+  @override
+  String get historyComplications => 'Problems in earlier pregnancies';
+
+  @override
+  String get gravidaLabel =>
+      'Number of pregnancies including this one (optional)';
+
+  @override
+  String get startJourney => 'Start my care journey';
+
+  @override
+  String get next => 'Next';
+
+  @override
+  String get back => 'Back';
+
+  @override
+  String get skip => 'Skip';
+
+  @override
+  String get save => 'Save';
+
+  @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get delete => 'Delete';
+
+  @override
+  String get edit => 'Edit';
+
+  @override
+  String get add => 'Add';
+
+  @override
+  String get close => 'Close';
+
+  @override
+  String get done => 'Done';
+
+  @override
+  String stepOf(int current, int total) {
+    return 'Step $current of $total';
+  }
+
+  @override
+  String greeting(String name) {
+    return 'Hello, $name';
+  }
+
+  @override
+  String get pregnancyJourney => 'Pregnancy journey';
+
+  @override
+  String weekTrimester(int week, String trimester) {
+    return 'Week $week • $trimester';
+  }
+
+  @override
+  String get trimester1 => '1st trimester';
+
+  @override
+  String get trimester2 => '2nd trimester';
+
+  @override
+  String get trimester3 => '3rd trimester';
+
+  @override
+  String gestationalAge(int weeks, int days) {
+    return '${weeks}w ${days}d pregnant';
+  }
+
+  @override
+  String dueDate(String date) {
+    return 'Due date: $date';
+  }
+
+  @override
+  String get eddSourceLmp => 'Calculated from your LMP';
+
+  @override
+  String get eddSourceClinician => 'Confirmed by your clinician';
+
+  @override
+  String get nextVisit => 'Next visit';
+
+  @override
+  String get noVisitPlanned => 'No visit planned yet';
+
+  @override
+  String get addVisitHint => 'Add the date your clinic gave you';
+
+  @override
+  String visitInDays(String type, int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'in $days days',
+      one: 'tomorrow',
+      zero: 'today',
+    );
+    return '$type • $_temp0';
+  }
+
+  @override
+  String get today => 'Today';
+
+  @override
+  String get todayItems => 'Hydration • Mood check • Rest';
+
+  @override
+  String get quickAccess => 'Quick access';
+
+  @override
+  String get myHealth => 'My health';
+
+  @override
+  String get baby => 'Baby';
+
+  @override
+  String get remindersTitle => 'Reminders';
+
+  @override
+  String get thisWeek => 'This week';
+
+  @override
+  String get openWeek => 'Read this week';
+
+  @override
+  String weekTitle(int week) {
+    return 'Week $week';
+  }
+
+  @override
+  String weekOf40(int week) {
+    return 'Week $week of 40';
+  }
+
+  @override
+  String get stageEarly => 'Early pregnancy';
+
+  @override
+  String get stageMiddle => 'Middle pregnancy';
+
+  @override
+  String get stageLate => 'Late pregnancy';
+
+  @override
+  String get cardBaby => 'Baby this week';
+
+  @override
+  String get cardBody => 'Your body';
+
+  @override
+  String get cardEat => 'Eat well';
+
+  @override
+  String get cardAppointments => 'Appointments';
+
+  @override
+  String get cardHabit => 'Healthy habit';
+
+  @override
+  String get cardMovements => 'Movements';
+
+  @override
+  String get cardWarning => 'Warning signs';
+
+  @override
+  String get cardReassurance => 'A reassuring reminder';
+
+  @override
+  String get cardMyth => 'Myth or fact?';
+
+  @override
+  String get previousWeek => 'Previous week';
+
+  @override
+  String get nextWeek => 'Next week';
+
+  @override
+  String get pastDueBanner =>
+      'Past your due date — follow your hospital\'s plan.';
+
+  @override
+  String get contactMaternityUnit => 'Contact your maternity unit';
+
+  @override
+  String get contactMaternityUnitBody =>
+      'You are more than 42 weeks pregnant by these dates. Please contact your maternity unit today.';
+
+  @override
+  String get tipsForEveryWeek => 'Helpful tips for every week';
+
+  @override
+  String get aboutWeeks => 'How pregnancy weeks are counted';
+
+  @override
+  String get showWarningSigns => 'Show all warning signs';
+
+  @override
+  String get warningListPregnancy => 'Pregnancy';
+
+  @override
+  String get warningListPostnatal => 'Mother after birth';
+
+  @override
+  String get warningListNewborn => 'Baby / child';
+
+  @override
+  String callEmergency(String number) {
+    return 'Call emergency $number';
+  }
+
+  @override
+  String get yourContacts => 'Your emergency contacts';
+
+  @override
+  String get addEmergencyContact => 'Add emergency contact';
+
+  @override
+  String get contactLabel => 'Name or relation';
+
+  @override
+  String get contactPhone => 'Phone number';
+
+  @override
+  String get contactPrimary => 'Main contact';
+
+  @override
+  String get phoneInvalid => 'Please enter a valid phone number.';
+
+  @override
+  String get mentalHealthHelp =>
+      'If you have these thoughts or feel unable to cope, you are not alone. Talk to someone now.';
+
+  @override
+  String callHelpline(String number) {
+    return 'Call helpline $number';
+  }
+
+  @override
+  String get movementAlert =>
+      'If movements are less than usual, stopped or changed, contact your maternity unit immediately. Do not wait until the next day.';
+
+  @override
+  String get callFailed =>
+      'Could not start the call. Please dial the number yourself.';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get languageSetting => 'Language';
+
+  @override
+  String get menu => 'Menu';
+
+  @override
+  String get loading => 'Loading…';
+
+  @override
+  String get notSet => 'Not set';
+
+  @override
+  String get visitTypeAnc => 'ANC appointment';
+
+  @override
+  String get visitTypePnc => 'Postnatal check (PNC)';
+
+  @override
+  String get visitTypeTest => 'Test';
+
+  @override
+  String get visitTypeScan => 'Scan';
+
+  @override
+  String get visitTypeOther => 'Other visit';
+
+  @override
+  String ageDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String ageWeeks(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count weeks',
+      one: '1 week',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String ageMonths(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count months',
+      one: '1 month',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String ageYearsMonths(int years, int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      years,
+      locale: localeName,
+      other: '$years years',
+      one: '1 year',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '$months months',
+      one: '1 month',
+      zero: '',
+    );
+    return '$_temp0 $_temp1';
+  }
+
+  @override
+  String childStageTitle(String name, String age) {
+    return '$name • $age';
+  }
+
+  @override
+  String correctedAge(String age) {
+    return 'Corrected age: $age (born early; used for growth and milestones)';
+  }
+
+  @override
+  String get childJourney => 'Child journey';
+
+  @override
+  String get journeyComplete =>
+      '3rd birthday reached — the care journey summary is ready.';
+
+  @override
+  String mythLine(String text) {
+    return 'Myth: $text';
+  }
+
+  @override
+  String factLine(String text) {
+    return 'Fact: $text';
+  }
 }
