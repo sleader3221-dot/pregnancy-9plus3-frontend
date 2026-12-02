@@ -27,7 +27,10 @@ Gaps flagged TODO(clinical): postnatal text, milestones, UIP windows/limits, hel
 - [x] done
 
 ## Phase 4 — Encrypted DB + repositories + migration test
-- [ ] done
+Plan: drift tables (SPEC §6 + app_settings) with LocalDate text converter · SQLCipher open with
+Keystore key (DatabaseKeyManager, fails closed) · repositories per feature with audit log ·
+schema dump drift_schemas/ + SchemaVerifier test · encryption test (wrong/no key fails) · CRUD tests.
+- [x] done
 
 ## Phase 5 — Onboarding + consent + Home + week cards + warning signs (S1–S8)
 - [ ] done
