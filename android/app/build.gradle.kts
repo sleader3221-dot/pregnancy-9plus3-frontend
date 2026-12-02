@@ -6,7 +6,8 @@ plugins {
 
 android {
     namespace = "in.firststep.pregnancy93"
-    compileSdk = flutter.compileSdkVersion
+    // flutter_local_notifications 23 requires compiling against API 37 (targetSdk unchanged).
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
