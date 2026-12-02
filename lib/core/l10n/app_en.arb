@@ -1,0 +1,9 @@
+{
+  "@@locale": "en",
+  "appTitle": "9+3 Care",
+  "@appTitle": {"description": "App name shown in the launcher and title bar"},
+  "warningSignsTitle": "Warning signs",
+  "@warningSignsTitle": {"description": "Persistent entry to the urgent warning-signs screen"},
+  "homeTitle": "Home",
+  "@homeTitle": {"description": "Home tab label"}
+}
