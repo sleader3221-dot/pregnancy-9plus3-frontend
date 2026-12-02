@@ -122,4 +122,32 @@ class UipSchedule {
     }
     return null;
   }
+
+  /// Child doses grouped by due age (days or months), youngest first, keeping
+  /// config order inside a group.
+  List<UipAgeGroup> childDosesByAge() {
+    final groups = <(int?, int?), List<UipDose>>{};
+    for (final d in forTarget(DoseTarget.child)) {
+      if (d.dueAgeDays == null && d.dueAgeMonths == null) continue;
+      (groups[(d.dueAgeDays, d.dueAgeMonths)] ??= []).add(d);
+    }
+    final result = [
+      for (final MapEntry(key: (days, months), value: list) in groups.entries)
+        UipAgeGroup(days: days, months: months, doses: list),
+    ]..sort((a, b) => a.approxDays.compareTo(b.approxDays));
+    return result;
+  }
+}
+
+/// Doses due at the same age.
+class UipAgeGroup {
+  const UipAgeGroup({this.days, this.months, required this.doses});
+
+  /// Exactly one of [days] or [months] is set.
+  final int? days;
+  final int? months;
+  final List<UipDose> doses;
+
+  /// For ordering only (months as average month length).
+  int get approxDays => days ?? (months! * 30.4375).round();
 }

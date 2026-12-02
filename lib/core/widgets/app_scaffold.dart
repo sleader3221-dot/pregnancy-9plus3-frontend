@@ -1,11 +1,15 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_spacing.dart';
+import 'decor.dart';
 import 'educational_footer.dart';
 import 'warning_widgets.dart';
 
 /// Scaffold for every main screen: the warning-signs action is always in the
-/// app bar (rule S2), and content screens end with the footer (rule S8).
+/// header (rule S2), and content screens end with the footer (rule S8).
+///
+/// With [header], the screen uses the mock-ups' large greeting header
+/// instead of an app bar (tab roots: Home, Journey, Log, Baby, More).
 class AppScaffold extends StatelessWidget {
   const AppScaffold({
     super.key,
@@ -16,6 +20,7 @@ class AppScaffold extends StatelessWidget {
     this.floatingActionButton,
     this.bottomNavigationBar,
     this.leading,
+    this.header,
   });
 
   final String title;
@@ -25,28 +30,45 @@ class AppScaffold extends StatelessWidget {
   final Widget? floatingActionButton;
   final Widget? bottomNavigationBar;
   final Widget? leading;
+  final Widget? header;
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        leading: leading,
-        title: Text(title),
-        actions: [...actions, const WarningSignsAction()],
+    final list = ListView(
+      padding: const EdgeInsetsDirectional.fromSTEB(
+        AppSpacing.lg + AppSpacing.xs,
+        AppSpacing.sm,
+        AppSpacing.lg + AppSpacing.xs,
+        AppSpacing.xxl,
       ),
+      children: [
+        if (header != null)
+          Padding(
+            padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.lg),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(child: header!),
+                ...actions,
+                const WarningSignsAction(),
+              ],
+            ),
+          ),
+        ...children,
+        if (showFooter) const EducationalFooter(),
+      ],
+    );
+    return Scaffold(
+      appBar: header != null
+          ? null
+          : AppBar(
+              leading: leading,
+              title: Text(title),
+              actions: [...actions, const WarningSignsAction()],
+            ),
       floatingActionButton: floatingActionButton,
       bottomNavigationBar: bottomNavigationBar,
-      body: SafeArea(
-        child: ListView(
-          padding: const EdgeInsetsDirectional.fromSTEB(
-            AppSpacing.lg,
-            AppSpacing.sm,
-            AppSpacing.lg,
-            AppSpacing.xxl,
-          ),
-          children: [...children, if (showFooter) const EducationalFooter()],
-        ),
-      ),
+      body: DecorBackground(child: SafeArea(child: list)),
     );
   }
 }

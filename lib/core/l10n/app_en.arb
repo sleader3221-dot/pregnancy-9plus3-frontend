@@ -451,5 +451,173 @@
     }
   },
   "quietHoursHelp": "No reminders appear during quiet hours. They wait until the morning.",
-  "remindersConsentOff": "You have not allowed reminders. You can allow them in the Privacy centre."
+  "remindersConsentOff": "You have not allowed reminders. You can allow them in the Privacy centre.",
+  "navHome": "Home",
+  "navJourney": "Journey",
+  "navLog": "Log",
+  "navBaby": "Baby",
+  "navMore": "More",
+  "wordmarkPregnancy": "Pregnancy",
+  "welcomeTagline": "Healthy mother. Happy baby.\nA healthier tomorrow.",
+  "welcomeJourney": "From 9 months of pregnancy to 3 years of your child's growth",
+  "getStarted": "Get started",
+  "homeSubtitle": "A healthy journey together",
+  "trimesterInBrackets": "({trimester})",
+  "@trimesterInBrackets": {
+    "placeholders": {
+      "trimester": {
+        "type": "String"
+      }
+    }
+  },
+  "seeBabyGrowth": "See baby growth",
+  "weekProgressLabel": "Pregnancy progress: week {week} of 40",
+  "@weekProgressLabel": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "careOverview": "Your care overview",
+  "tileLogTitle": "Log BP & weight",
+  "tileLogBody": "Track your health",
+  "tileNutritionTitle": "Nutrition & diet",
+  "tileNutritionBody": "Eat well this week",
+  "tileCarePlanTitle": "Care plan",
+  "tileCarePlanBody": "Visits & checks",
+  "tileBabyTitle": "Know your baby",
+  "tileBabyBody": "Growth & milestones",
+  "visitDateLine": "Date: {date}",
+  "@visitDateLine": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "inDays": "{days, plural, =0{today} =1{tomorrow} other{in {days} days}}",
+  "@inDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "view": "View",
+  "dailyTip": "Your daily tip",
+  "todayCheckIn": "Today's check-in",
+  "quickBabyDevelopment": "Baby development",
+  "quickNutrition": "Nutrition guide",
+  "quickVaccines": "Vaccination schedule",
+  "seeAll": "See all",
+  "getHelp": "Get help",
+  "supportNotDiagnosis": "Support • not diagnosis",
+  "profileTitle": "My profile",
+  "momToBe": "Mom-to-be",
+  "statWeeks": "Weeks",
+  "statWeight": "Weight",
+  "statDaysToGo": "Days to go",
+  "weightKg": "{kg} kg",
+  "@weightKg": {
+    "placeholders": {
+      "kg": {
+        "type": "String"
+      }
+    }
+  },
+  "healthBackground": "Health background (as reported)",
+  "nothingRecorded": "Nothing recorded",
+  "careTeam": "My care team",
+  "careTeamEmpty": "Add the people you would call in an emergency.",
+  "moreSection": "More",
+  "journeyTitle": "Your journey",
+  "journeySubtitle": "The app changes its guidance as your family moves through life stages.",
+  "journeyPregnancyBody": "Week-by-week & trimester",
+  "journeyBirthBody": "Birth details & transition",
+  "journeyInfantBody": "Vaccines, feeding, growth",
+  "journeyToddlerBody": "Milestones, safety, routine",
+  "youAreHere": "You are here",
+  "weekByWeek": "Week by week",
+  "carePlanBody": "Visit calendar and reminders",
+  "logTitle": "How are you today?",
+  "logSubtitle": "Track your daily health and wellness",
+  "bpAndWeight": "Blood pressure & weight",
+  "bpLabel": "BP",
+  "bpUnit": "mmHg",
+  "bpValue": "{systolic}/{diastolic}",
+  "@bpValue": {
+    "placeholders": {
+      "systolic": {
+        "type": "int"
+      },
+      "diastolic": {
+        "type": "int"
+      }
+    }
+  },
+  "weightLabel": "Weight",
+  "systolicLabel": "Upper number (systolic)",
+  "diastolicLabel": "Lower number (diastolic)",
+  "weightKgLabel": "Weight in kg",
+  "tapToAdd": "Tap to add",
+  "invalidNumber": "Please check this number.",
+  "anySymptoms": "Any symptoms?",
+  "urgentSymptoms": "Urgent signs…",
+  "moodEnergy": "Mood & energy",
+  "moodHappy": "Happy",
+  "moodCalm": "Calm",
+  "moodTired": "Tired",
+  "moodSad": "Sad",
+  "sleepLabel": "Sleep",
+  "sleepHours": "{hours} h",
+  "@sleepHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "waterLabel": "Water",
+  "waterGlasses": "{count, plural, =0{No glasses yet} =1{1 glass} other{{count} glasses}}",
+  "@waterGlasses": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "glassNumber": "Glass {number}",
+  "@glassNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "saveLog": "Save today's log",
+  "logSaved": "Saved. Thank you for checking in.",
+  "logEmpty": "Add at least one entry to save.",
+  "bpContactClinicTitle": "Contact your clinic today",
+  "lastReading": "Last: {value} · {date}",
+  "@lastReading": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "babyTitle": "Know your baby",
+  "afterBirth": "After birth",
+  "vaccineSchedule": "Vaccination schedule",
+  "vaccineTrackerNote": "A personal tracker. Your MCP / vaccination card is the official record.",
+  "inPregnancy": "In pregnancy",
+  "atBirth": "At birth",
+  "growthAfterBirth": "Growth and milestone tracking starts after your baby is born.",
+  "endemicNote": "Only in some districts",
+  "weekShort": "Week",
+  "careProfileTitle": "Create your care profile"
 }

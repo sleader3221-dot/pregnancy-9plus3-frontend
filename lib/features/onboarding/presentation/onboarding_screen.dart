@@ -9,7 +9,11 @@ import '../../../core/router/routes.dart';
 import '../../../core/state/app_state.dart';
 import '../../../core/state/onboarding_state.dart';
 import '../../../core/theme/app_spacing.dart';
+import '../../../core/theme/semantic_colors.dart';
+import '../../../core/widgets/deck_art.dart';
+import '../../../core/widgets/decor.dart';
 import '../../../core/widgets/format.dart';
+import '../../../core/widgets/soft_card.dart';
 import '../../../core/widgets/warning_widgets.dart';
 import '../../../domain/local_date.dart';
 import '../../../domain/pregnancy_dates.dart';
@@ -22,6 +26,7 @@ class OnboardingScreen extends ConsumerStatefulWidget {
 
   static const nextKey = Key('onboarding-next');
   static const startKey = Key('onboarding-start');
+  static const getStartedKey = Key('onboarding-get-started');
 
   @override
   ConsumerState<OnboardingScreen> createState() => _OnboardingScreenState();
@@ -29,6 +34,7 @@ class OnboardingScreen extends ConsumerStatefulWidget {
 
 class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
   static const _steps = 6;
+  var _welcome = true;
   var _step = 0;
   var _consentCore = false;
   var _consentReminders = true;
@@ -142,51 +148,86 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final last = _step == _steps - 1;
+    if (_welcome) {
+      return _WelcomePage(onStart: () => setState(() => _welcome = false));
+    }
     return Scaffold(
       appBar: AppBar(
-        leading: _step == 0
-            ? null
-            : IconButton(
-                tooltip: l10n.back,
-                icon: const BackButtonIcon(),
-                onPressed: () => setState(() => _step--),
-              ),
-        title: Text(l10n.stepOf(_step + 1, _steps)),
+        leading: IconButton(
+          tooltip: l10n.back,
+          icon: const BackButtonIcon(),
+          onPressed: () => setState(() {
+            if (_step == 0) {
+              _welcome = true;
+            } else {
+              _step--;
+            }
+          }),
+        ),
+        title: Text(l10n.careProfileTitle),
         actions: const [WarningSignsAction()],
       ),
-      body: SafeArea(
-        child: Column(
-          children: [
-            LinearProgressIndicator(value: (_step + 1) / _steps),
-            Expanded(
-              child: ListView(
-                padding: const EdgeInsetsDirectional.all(AppSpacing.lg),
-                children: switch (_step) {
-                  0 => _languageStep(l10n, theme),
-                  1 => _privacyStep(l10n, theme),
-                  2 => _consentStep(l10n, theme),
-                  3 => _datesStep(l10n, theme),
-                  4 => _profileStep(l10n, theme),
-                  _ => _historyStep(l10n, theme),
-                },
+      body: DecorBackground(
+        child: SafeArea(
+          child: Column(
+            children: [
+              Padding(
+                padding: const EdgeInsetsDirectional.symmetric(
+                  horizontal: AppSpacing.xl,
+                ),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: LinearProgressIndicator(
+                        value: (_step + 1) / _steps,
+                      ),
+                    ),
+                    const SizedBox(width: AppSpacing.md),
+                    Text(
+                      l10n.stepOf(_step + 1, _steps),
+                      style: theme.textTheme.labelMedium,
+                    ),
+                  ],
+                ),
               ),
-            ),
-            Padding(
-              padding: const EdgeInsetsDirectional.all(AppSpacing.lg),
-              child: SizedBox(
-                width: double.infinity,
-                child: FilledButton(
-                  key: last
-                      ? OnboardingScreen.startKey
-                      : OnboardingScreen.nextKey,
-                  onPressed: _canContinue ? _next : null,
-                  child: Text(
-                    last ? l10n.startJourney.toUpperCase() : l10n.next,
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsetsDirectional.all(AppSpacing.xl),
+                  children: switch (_step) {
+                    0 => _languageStep(l10n, theme),
+                    1 => _privacyStep(l10n, theme),
+                    2 => _consentStep(l10n, theme),
+                    3 => _datesStep(l10n, theme),
+                    4 => _profileStep(l10n, theme),
+                    _ => _historyStep(l10n, theme),
+                  },
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsetsDirectional.fromSTEB(
+                  AppSpacing.xl,
+                  AppSpacing.sm,
+                  AppSpacing.xl,
+                  AppSpacing.lg,
+                ),
+                child: SizedBox(
+                  width: double.infinity,
+                  child: FilledButton(
+                    key: last
+                        ? OnboardingScreen.startKey
+                        : OnboardingScreen.nextKey,
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size.fromHeight(56),
+                    ),
+                    onPressed: _canContinue ? _next : null,
+                    child: Text(
+                      last ? l10n.startJourney.toUpperCase() : l10n.next,
+                    ),
                   ),
                 ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );
@@ -216,11 +257,14 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
             ref.read(settingsRepositoryProvider).set(SettingKeys.language, v);
           }
         },
-        child: Column(
-          children: [
-            for (final e in names.entries)
-              RadioListTile<String>(value: e.key, title: Text(e.value)),
-          ],
+        child: SoftCard(
+          padding: const EdgeInsetsDirectional.all(AppSpacing.sm),
+          child: Column(
+            children: [
+              for (final e in names.entries)
+                RadioListTile<String>(value: e.key, title: Text(e.value)),
+            ],
+          ),
         ),
       ),
     ];
@@ -233,32 +277,46 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
       (Icons.medical_information_outlined, l10n.onbPrivacyPoint2),
       (Icons.local_hospital_outlined, l10n.onbPrivacyPoint3),
     ])
-      ListTile(
-        contentPadding: EdgeInsetsDirectional.zero,
-        leading: Icon(icon, color: theme.colorScheme.primary),
-        title: Text(text, style: theme.textTheme.bodyLarge),
+      Padding(
+        padding: const EdgeInsetsDirectional.only(bottom: AppSpacing.md),
+        child: SoftCard(
+          padding: const EdgeInsetsDirectional.all(AppSpacing.sm),
+          child: ListTile(
+            leading: IconBubble(
+              icon: icon,
+              tile: SemanticColors.of(context).pink,
+              size: 44,
+            ),
+            title: Text(text, style: theme.textTheme.bodyLarge),
+          ),
+        ),
       ),
   ];
 
   List<Widget> _consentStep(AppLocalizations l10n, ThemeData theme) => [
     ..._header(theme, l10n.onbConsentTitle, l10n.onbConsentBody),
-    SwitchListTile(
-      contentPadding: EdgeInsetsDirectional.zero,
-      value: _consentCore,
-      onChanged: (v) => setState(() => _consentCore = v),
-      title: Text(l10n.consentCoreTitle),
-      subtitle: Text(
-        _consentCore
-            ? l10n.consentCoreBody
-            : '${l10n.consentCoreBody} ${l10n.consentRequired}',
+    SoftCard(
+      padding: const EdgeInsetsDirectional.all(AppSpacing.sm),
+      child: SwitchListTile(
+        value: _consentCore,
+        onChanged: (v) => setState(() => _consentCore = v),
+        title: Text(l10n.consentCoreTitle),
+        subtitle: Text(
+          _consentCore
+              ? l10n.consentCoreBody
+              : '${l10n.consentCoreBody} ${l10n.consentRequired}',
+        ),
       ),
     ),
-    SwitchListTile(
-      contentPadding: EdgeInsetsDirectional.zero,
-      value: _consentReminders,
-      onChanged: (v) => setState(() => _consentReminders = v),
-      title: Text(l10n.consentRemindersTitle),
-      subtitle: Text(l10n.consentRemindersBody),
+    const SizedBox(height: AppSpacing.md),
+    SoftCard(
+      padding: const EdgeInsetsDirectional.all(AppSpacing.sm),
+      child: SwitchListTile(
+        value: _consentReminders,
+        onChanged: (v) => setState(() => _consentReminders = v),
+        title: Text(l10n.consentRemindersTitle),
+        subtitle: Text(l10n.consentRemindersBody),
+      ),
     ),
   ];
 
@@ -279,10 +337,11 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
       required LocalDate first,
       required LocalDate last,
       required ValueChanged<LocalDate?> onChanged,
-    }) => Card(
+    }) => SoftCard(
+      padding: const EdgeInsetsDirectional.all(AppSpacing.xs),
       child: ListTile(
         key: key,
-        leading: Icon(Icons.calendar_month, color: theme.colorScheme.primary),
+        leading: const ArtIcon(DeckArt.calendar, size: 44),
         title: Text(label),
         subtitle: Text(
           value == null ? l10n.selectDate : formatDate(context, value),
@@ -416,4 +475,108 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
     _field(_medicines, l10n.historyMedicines, null),
     _field(_complications, l10n.historyComplications, null),
   ];
+}
+
+/// Welcome page (mock-up slide 2): emblem, word-mark, tagline, the deck's
+/// mother-and-child art and "Get started". Warning signs stay one tap away.
+class _WelcomePage extends StatelessWidget {
+  const _WelcomePage({required this.onStart});
+
+  final VoidCallback onStart;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    final semantic = SemanticColors.of(context);
+    return Scaffold(
+      body: DecorBackground(
+        child: SafeArea(
+          child: Column(
+            children: [
+              const Align(
+                alignment: AlignmentDirectional.centerEnd,
+                child: Padding(
+                  padding: EdgeInsetsDirectional.all(AppSpacing.sm),
+                  child: WarningSignsAction(),
+                ),
+              ),
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsetsDirectional.symmetric(
+                    horizontal: AppSpacing.xl,
+                  ),
+                  children: [
+                    const DeckIllustration(
+                      DeckImages.logo,
+                      height: 112,
+                      fit: BoxFit.contain,
+                    ),
+                    const SizedBox(height: AppSpacing.sm),
+                    Wordmark(
+                      first: l10n.wordmarkPregnancy,
+                      second: l10n.appTitle,
+                    ),
+                    const SizedBox(height: AppSpacing.sm),
+                    Text(
+                      l10n.welcomeTagline,
+                      textAlign: TextAlign.center,
+                      style: theme.textTheme.titleSmall?.copyWith(
+                        color: semantic.ink,
+                      ),
+                    ),
+                    const SizedBox(height: AppSpacing.xl),
+                    Container(
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(
+                          AppSpacing.heroRadius,
+                        ),
+                        boxShadow: [
+                          BoxShadow(
+                            color: semantic.shadow,
+                            blurRadius: 24,
+                            offset: const Offset(0, 10),
+                          ),
+                        ],
+                      ),
+                      child: const AspectRatio(
+                        aspectRatio: 1240 / 753,
+                        child: DeckIllustration(
+                          DeckImages.heroFamily,
+                          radius: AppSpacing.heroRadius,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: AppSpacing.xl),
+                    Text(
+                      l10n.welcomeJourney,
+                      textAlign: TextAlign.center,
+                      style: theme.textTheme.titleMedium,
+                    ),
+                    const SizedBox(height: AppSpacing.sm),
+                    Text(
+                      l10n.onbPrivacyPoint2,
+                      textAlign: TextAlign.center,
+                      style: theme.textTheme.bodyMedium?.copyWith(
+                        color: semantic.muted,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsetsDirectional.all(AppSpacing.xl),
+                child: GradientPillButton(
+                  key: OnboardingScreen.getStartedKey,
+                  label: l10n.getStarted,
+                  icon: Icons.arrow_forward_rounded,
+                  onPressed: onStart,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
 }

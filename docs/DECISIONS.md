@@ -32,3 +32,14 @@
     individually and the rest merge into one digest, so the day never exceeds the cap.
 16. **Reboot** — flutter_local_notifications re-registers scheduled alarms on BOOT_COMPLETED; the app also
     reschedules idempotently on every start (stable ids from FNV-1a hashes of reminder keys).
+17. **UI follows the deck's app mock-ups, not the slide chrome** — colours were sampled from slides 2 and 19
+    (rose #E73680, plum #4D1854, blush #FCF5FD). Text and button roses were darkened (#D81B60, #B0124F) for
+    WCAG AA. The generated teal `AppColors` remain for danger/tertiary.
+18. **Poppins bundled** (SIL OFL, `assets/fonts/OFL-Poppins.txt`) as the mock-up typeface; Noto families are
+    fallbacks for Kannada, Devanagari and Urdu.
+19. **Artwork comes from the deck itself** — `tool/extract_deck_art.py` crops the icons and illustrations from
+    the pptx media. Nothing is generated or downloaded; no new packages.
+20. **Bottom navigation** — five tabs in a `StatefulShellRoute.indexedStack`; Log is the centre action. Warning
+    signs stay in every tab header (S2).
+21. **Log screen prompts** use only `bp_thresholds.json` (SPEC 7.5). No "normal" wording and no water target,
+    because neither is in the content assets.

@@ -36,4 +36,26 @@ class BpThresholds {
   final BpLimit urgent;
   final List<String> urgentSymptomCodes;
   final bool requiresReview;
+
+  /// SPEC 7.5: the urgent limit, or any reading together with a listed
+  /// symptom, opens the warning-sign screen; the lower limit prompts
+  /// "Contact your clinic today". Below both, the app says nothing about the
+  /// value (rule S1: never "normal").
+  BpPrompt classify(
+    int systolic,
+    int diastolic, {
+    Set<String> symptomCodes = const {},
+  }) {
+    if (urgent.reachedBy(systolic, diastolic) ||
+        urgentSymptomCodes.any(symptomCodes.contains)) {
+      return BpPrompt.warningSigns;
+    }
+    if (contactClinicToday.reachedBy(systolic, diastolic)) {
+      return BpPrompt.contactClinicToday;
+    }
+    return BpPrompt.none;
+  }
 }
+
+/// What the app shows after a BP reading is saved.
+enum BpPrompt { none, contactClinicToday, warningSigns }

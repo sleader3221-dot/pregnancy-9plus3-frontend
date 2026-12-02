@@ -802,4 +802,319 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get remindersConsentOff =>
       'You have not allowed reminders. You can allow them in the Privacy centre.';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navJourney => 'Journey';
+
+  @override
+  String get navLog => 'Log';
+
+  @override
+  String get navBaby => 'Baby';
+
+  @override
+  String get navMore => 'More';
+
+  @override
+  String get wordmarkPregnancy => 'Pregnancy';
+
+  @override
+  String get welcomeTagline =>
+      'Healthy mother. Happy baby.\nA healthier tomorrow.';
+
+  @override
+  String get welcomeJourney =>
+      'From 9 months of pregnancy to 3 years of your child\'s growth';
+
+  @override
+  String get getStarted => 'Get started';
+
+  @override
+  String get homeSubtitle => 'A healthy journey together';
+
+  @override
+  String trimesterInBrackets(String trimester) {
+    return '($trimester)';
+  }
+
+  @override
+  String get seeBabyGrowth => 'See baby growth';
+
+  @override
+  String weekProgressLabel(int week) {
+    return 'Pregnancy progress: week $week of 40';
+  }
+
+  @override
+  String get careOverview => 'Your care overview';
+
+  @override
+  String get tileLogTitle => 'Log BP & weight';
+
+  @override
+  String get tileLogBody => 'Track your health';
+
+  @override
+  String get tileNutritionTitle => 'Nutrition & diet';
+
+  @override
+  String get tileNutritionBody => 'Eat well this week';
+
+  @override
+  String get tileCarePlanTitle => 'Care plan';
+
+  @override
+  String get tileCarePlanBody => 'Visits & checks';
+
+  @override
+  String get tileBabyTitle => 'Know your baby';
+
+  @override
+  String get tileBabyBody => 'Growth & milestones';
+
+  @override
+  String visitDateLine(String date) {
+    return 'Date: $date';
+  }
+
+  @override
+  String inDays(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'in $days days',
+      one: 'tomorrow',
+      zero: 'today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get view => 'View';
+
+  @override
+  String get dailyTip => 'Your daily tip';
+
+  @override
+  String get todayCheckIn => 'Today\'s check-in';
+
+  @override
+  String get quickBabyDevelopment => 'Baby development';
+
+  @override
+  String get quickNutrition => 'Nutrition guide';
+
+  @override
+  String get quickVaccines => 'Vaccination schedule';
+
+  @override
+  String get seeAll => 'See all';
+
+  @override
+  String get getHelp => 'Get help';
+
+  @override
+  String get supportNotDiagnosis => 'Support • not diagnosis';
+
+  @override
+  String get profileTitle => 'My profile';
+
+  @override
+  String get momToBe => 'Mom-to-be';
+
+  @override
+  String get statWeeks => 'Weeks';
+
+  @override
+  String get statWeight => 'Weight';
+
+  @override
+  String get statDaysToGo => 'Days to go';
+
+  @override
+  String weightKg(String kg) {
+    return '$kg kg';
+  }
+
+  @override
+  String get healthBackground => 'Health background (as reported)';
+
+  @override
+  String get nothingRecorded => 'Nothing recorded';
+
+  @override
+  String get careTeam => 'My care team';
+
+  @override
+  String get careTeamEmpty => 'Add the people you would call in an emergency.';
+
+  @override
+  String get moreSection => 'More';
+
+  @override
+  String get journeyTitle => 'Your journey';
+
+  @override
+  String get journeySubtitle =>
+      'The app changes its guidance as your family moves through life stages.';
+
+  @override
+  String get journeyPregnancyBody => 'Week-by-week & trimester';
+
+  @override
+  String get journeyBirthBody => 'Birth details & transition';
+
+  @override
+  String get journeyInfantBody => 'Vaccines, feeding, growth';
+
+  @override
+  String get journeyToddlerBody => 'Milestones, safety, routine';
+
+  @override
+  String get youAreHere => 'You are here';
+
+  @override
+  String get weekByWeek => 'Week by week';
+
+  @override
+  String get carePlanBody => 'Visit calendar and reminders';
+
+  @override
+  String get logTitle => 'How are you today?';
+
+  @override
+  String get logSubtitle => 'Track your daily health and wellness';
+
+  @override
+  String get bpAndWeight => 'Blood pressure & weight';
+
+  @override
+  String get bpLabel => 'BP';
+
+  @override
+  String get bpUnit => 'mmHg';
+
+  @override
+  String bpValue(int systolic, int diastolic) {
+    return '$systolic/$diastolic';
+  }
+
+  @override
+  String get weightLabel => 'Weight';
+
+  @override
+  String get systolicLabel => 'Upper number (systolic)';
+
+  @override
+  String get diastolicLabel => 'Lower number (diastolic)';
+
+  @override
+  String get weightKgLabel => 'Weight in kg';
+
+  @override
+  String get tapToAdd => 'Tap to add';
+
+  @override
+  String get invalidNumber => 'Please check this number.';
+
+  @override
+  String get anySymptoms => 'Any symptoms?';
+
+  @override
+  String get urgentSymptoms => 'Urgent signs…';
+
+  @override
+  String get moodEnergy => 'Mood & energy';
+
+  @override
+  String get moodHappy => 'Happy';
+
+  @override
+  String get moodCalm => 'Calm';
+
+  @override
+  String get moodTired => 'Tired';
+
+  @override
+  String get moodSad => 'Sad';
+
+  @override
+  String get sleepLabel => 'Sleep';
+
+  @override
+  String sleepHours(int hours) {
+    return '$hours h';
+  }
+
+  @override
+  String get waterLabel => 'Water';
+
+  @override
+  String waterGlasses(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count glasses',
+      one: '1 glass',
+      zero: 'No glasses yet',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String glassNumber(int number) {
+    return 'Glass $number';
+  }
+
+  @override
+  String get saveLog => 'Save today\'s log';
+
+  @override
+  String get logSaved => 'Saved. Thank you for checking in.';
+
+  @override
+  String get logEmpty => 'Add at least one entry to save.';
+
+  @override
+  String get bpContactClinicTitle => 'Contact your clinic today';
+
+  @override
+  String lastReading(String value, String date) {
+    return 'Last: $value · $date';
+  }
+
+  @override
+  String get babyTitle => 'Know your baby';
+
+  @override
+  String get afterBirth => 'After birth';
+
+  @override
+  String get vaccineSchedule => 'Vaccination schedule';
+
+  @override
+  String get vaccineTrackerNote =>
+      'A personal tracker. Your MCP / vaccination card is the official record.';
+
+  @override
+  String get inPregnancy => 'In pregnancy';
+
+  @override
+  String get atBirth => 'At birth';
+
+  @override
+  String get growthAfterBirth =>
+      'Growth and milestone tracking starts after your baby is born.';
+
+  @override
+  String get endemicNote => 'Only in some districts';
+
+  @override
+  String get weekShort => 'Week';
+
+  @override
+  String get careProfileTitle => 'Create your care profile';
 }

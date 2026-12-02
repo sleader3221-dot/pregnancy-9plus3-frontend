@@ -2,9 +2,10 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_spacing.dart';
 import '../theme/semantic_colors.dart';
+import 'soft_card.dart';
 
-/// The deck's rounded, tinted card: an overline label, a title and optional
-/// body. Used for stage, next-visit, today and quick-access cards.
+/// A pastel mock-up tile: an overline label, a title and optional body.
+/// Used for stage, child and info cards.
 class TintCard extends StatelessWidget {
   const TintCard({
     super.key,
@@ -13,6 +14,7 @@ class TintCard extends StatelessWidget {
     required this.color,
     this.body,
     this.icon,
+    this.leading,
     this.onTap,
     this.trailing,
     this.child,
@@ -23,6 +25,9 @@ class TintCard extends StatelessWidget {
   final Color color;
   final String? body;
   final IconData? icon;
+
+  /// Replaces [icon] (for example a deck [ArtIcon]).
+  final Widget? leading;
   final VoidCallback? onTap;
   final Widget? trailing;
   final Widget? child;
@@ -31,15 +36,26 @@ class TintCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final semantic = SemanticColors.of(context);
-    final content = Padding(
-      padding: const EdgeInsetsDirectional.all(AppSpacing.lg),
+    final lead =
+        leading ??
+        (icon == null
+            ? null
+            : Container(
+                width: 44,
+                height: 44,
+                decoration: BoxDecoration(
+                  color: semantic.cardSurface.withValues(alpha: 0.85),
+                  shape: BoxShape.circle,
+                ),
+                child: Icon(icon, color: semantic.overlineOnStage),
+              ));
+    return SoftCard(
+      color: color,
+      onTap: onTap,
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          if (icon != null) ...[
-            Icon(icon, color: semantic.onStage),
-            const SizedBox(width: AppSpacing.md),
-          ],
+          if (lead != null) ...[lead, const SizedBox(width: AppSpacing.md)],
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -77,17 +93,9 @@ class TintCard extends StatelessWidget {
           ),
           ?trailing,
           if (onTap != null && trailing == null)
-            Icon(Icons.chevron_right, color: semantic.onStage),
+            Icon(Icons.chevron_right_rounded, color: semantic.onStage),
         ],
       ),
-    );
-    return Material(
-      color: color,
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.all(Radius.circular(AppSpacing.cardRadius)),
-      ),
-      clipBehavior: Clip.antiAlias,
-      child: onTap == null ? content : InkWell(onTap: onTap, child: content),
     );
   }
 }

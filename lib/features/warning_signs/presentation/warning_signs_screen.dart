@@ -86,13 +86,35 @@ class _WarningSignsState extends ConsumerState<WarningSignsScreen> {
                 onSelectionChanged: (s) => setState(() => _selected = s.first),
               ),
               const SizedBox(height: AppSpacing.lg),
-              Text(list.title, style: theme.textTheme.headlineSmall),
-              const SizedBox(height: AppSpacing.xs),
-              ReviewBadge(pending: list.requiresReview),
-              const SizedBox(height: AppSpacing.sm),
-              Text(list.intro, style: theme.textTheme.bodyLarge),
-              const SizedBox(height: AppSpacing.md),
-              for (final item in list.items) _WarningItemTile(item: item),
+              Container(
+                padding: const EdgeInsetsDirectional.all(AppSpacing.xl),
+                decoration: BoxDecoration(
+                  color: semantic.dangerContainer,
+                  borderRadius: BorderRadius.circular(AppSpacing.heroRadius),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      list.title,
+                      style: theme.textTheme.headlineSmall?.copyWith(
+                        color: semantic.danger,
+                      ),
+                    ),
+                    const SizedBox(height: AppSpacing.xs),
+                    ReviewBadge(pending: list.requiresReview),
+                    const SizedBox(height: AppSpacing.sm),
+                    Text(
+                      list.intro,
+                      style: theme.textTheme.bodyLarge?.copyWith(
+                        color: semantic.onDangerContainer,
+                      ),
+                    ),
+                    const SizedBox(height: AppSpacing.md),
+                    for (final item in list.items) _WarningItemTile(item: item),
+                  ],
+                ),
+              ),
               if (kind == WarningListKind.pregnancy &&
                   stage != null &&
                   stage.displayWeek >= 24) ...[
@@ -142,21 +164,28 @@ class _DoNotWaitBanner extends ConsumerWidget {
     return Container(
       padding: const EdgeInsetsDirectional.all(AppSpacing.lg),
       decoration: BoxDecoration(
-        color: semantic.ink,
-        borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
+        color: semantic.urgentSurface,
+        borderRadius: BorderRadius.circular(AppSpacing.heroRadius),
+        boxShadow: [
+          BoxShadow(
+            color: semantic.shadow,
+            blurRadius: 18,
+            offset: const Offset(0, 6),
+          ),
+        ],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
             children: [
-              Icon(Icons.emergency, color: theme.colorScheme.surface),
+              Icon(Icons.emergency, color: semantic.onHero),
               const SizedBox(width: AppSpacing.sm),
               Expanded(
                 child: Text(
                   l10n.doNotWaitTitle.toUpperCase(),
                   style: theme.textTheme.titleMedium?.copyWith(
-                    color: theme.colorScheme.surface,
+                    color: semantic.onHero,
                   ),
                 ),
               ),
@@ -165,9 +194,12 @@ class _DoNotWaitBanner extends ConsumerWidget {
           const SizedBox(height: AppSpacing.xs),
           Text(
             l10n.doNotWaitBody,
-            style: theme.textTheme.bodyLarge?.copyWith(
-              color: theme.colorScheme.surface,
-            ),
+            style: theme.textTheme.bodyLarge?.copyWith(color: semantic.onHero),
+          ),
+          const SizedBox(height: AppSpacing.sm),
+          Text(
+            l10n.supportNotDiagnosis,
+            style: theme.textTheme.titleSmall?.copyWith(color: semantic.gold),
           ),
           const SizedBox(height: AppSpacing.md),
           FilledButton.icon(
@@ -176,7 +208,7 @@ class _DoNotWaitBanner extends ConsumerWidget {
               backgroundColor: semantic.danger,
               foregroundColor: semantic.onDanger,
             ),
-            icon: const Icon(Icons.call),
+            icon: const Icon(Icons.call_rounded),
             label: Text(l10n.callEmergency(emergencyNumber)),
             onPressed: () => callNumber(context, ref, emergencyNumber),
           ),
@@ -256,7 +288,8 @@ class _WarningItemTile extends StatelessWidget {
           Expanded(
             child: Text(
               item.text,
-              style: Theme.of(context).textTheme.bodyLarge,
+              style: Theme.of(context).textTheme.bodyLarge
+                  ?.copyWith(color: semantic.onDangerContainer),
             ),
           ),
         ],

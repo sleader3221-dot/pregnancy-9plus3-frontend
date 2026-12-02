@@ -17,6 +17,10 @@ void main() {
     testWidgets('fresh install walks through to week 1 home', (tester) async {
       final app = await TestApp.start(tester);
       expect(find.byType(OnboardingScreen), findsOneWidget);
+      // Welcome page (deck slide 2) first.
+      expect(find.text('Get started'), findsOneWidget);
+      await tester.tap(find.byKey(OnboardingScreen.getStartedKey));
+      await settle(tester);
 
       Future<void> next() async {
         await tester.tap(find.byKey(OnboardingScreen.nextKey));
@@ -48,7 +52,8 @@ void main() {
 
       expect(find.byType(HomeScreen), findsOneWidget);
       expect(find.text('Hello, Meera'), findsOneWidget);
-      expect(find.text('Week 1 • 1st trimester'), findsOneWidget);
+      expect(find.text('Week 1'), findsOneWidget);
+      expect(find.text('(1st trimester)'), findsOneWidget);
       final consent = await tester.runAsync(
         () => app.db.select(app.db.consentRecords).get(),
       );
@@ -69,14 +74,16 @@ void main() {
     testWidgets('shows the deck layout', (tester) async {
       await TestApp.start(tester, seedDemo: true);
       expect(find.text('Hello, Meera'), findsOneWidget);
-      expect(find.text('Week 24 • 2nd trimester'), findsOneWidget);
+      expect(find.text('Week 24'), findsOneWidget);
+      expect(find.text('(2nd trimester)'), findsOneWidget);
       expect(find.textContaining('Calculated from your LMP'), findsOneWidget);
-      expect(find.text('ANC appointment • in 3 days'), findsOneWidget);
+      expect(find.text('ANC appointment'), findsOneWidget);
+      expect(find.text('in 3 days'), findsOneWidget);
+      await scrollTo(tester, find.text('Your care overview'));
+      expect(find.text('Your care overview'), findsOneWidget);
+      await scrollTo(tester, find.text('Hydration • Mood check • Rest'));
       expect(find.text('Hydration • Mood check • Rest'), findsOneWidget);
-      await tester.scrollUntilVisible(
-        find.byKey(WarningSignsEntryCard.cardKey),
-        200,
-      );
+      await scrollTo(tester, find.byKey(WarningSignsEntryCard.cardKey));
       expect(find.byType(EducationalFooter), findsOneWidget);
       expectDangerOnlyInWarningSurfaces(tester);
     });
@@ -85,10 +92,7 @@ void main() {
       tester,
     ) async {
       final app = await TestApp.start(tester, seedDemo: true);
-      await tester.scrollUntilVisible(
-        find.byKey(WarningSignsEntryCard.cardKey),
-        200,
-      );
+      await scrollTo(tester, find.byKey(WarningSignsEntryCard.cardKey));
       await tester.tap(find.byKey(WarningSignsEntryCard.cardKey));
       await tester.pump(); // one frame: no transition animation
       expect(find.byType(WarningSignsScreen), findsOneWidget);
@@ -106,7 +110,7 @@ void main() {
       const s4 =
           'If movements are less than usual, stopped or changed, contact '
           'your maternity unit immediately. Do not wait until the next day.';
-      await tester.scrollUntilVisible(find.text(s4), 200);
+      await scrollTo(tester, find.text(s4));
       expect(find.text(s4), findsOneWidget);
     });
 
@@ -149,7 +153,7 @@ void main() {
         final app = await TestApp.start(tester, seedDemo: true);
         app.go(route);
         await settle(tester);
-        await tester.scrollUntilVisible(find.byType(EducationalFooter), 400);
+        await scrollTo(tester, find.byType(EducationalFooter));
         expect(find.byType(EducationalFooter), findsOneWidget);
       });
     }

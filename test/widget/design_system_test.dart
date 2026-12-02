@@ -7,6 +7,7 @@ import 'package:pregnancy93/features/gallery/gallery_screen.dart';
 
 import '../helpers/danger_audit.dart';
 import '../helpers/fonts.dart';
+import '../helpers/images.dart';
 import '../helpers/pump_app.dart';
 
 double contrast(Color a, Color b) {
@@ -53,6 +54,15 @@ void main() {
         'danger/surface': (sem.danger, s.surface),
         'onCaution/caution': (sem.onCaution, sem.caution),
       };
+      for (final (i, t) in sem.tiles.indexed) {
+        body['onStage/tile$i'] = (sem.onStage, t.background);
+        body['brandOnTint/tile$i'] = (sem.brandOnTint, t.background);
+      }
+      body['onHero/heroStart'] = (sem.onHero, sem.heroGradient.first);
+      body['onHero/heroMid'] = (sem.onHero, sem.heroGradient[1]);
+      body['onHero/profile'] = (sem.onHero, sem.profileGradient.first);
+      body['onHero/brand'] = (sem.onHero, sem.brand);
+      body['gold/urgent'] = (sem.gold, sem.urgentSurface);
       for (final e in body.entries) {
         test('$name ${e.key} ≥ 4.5:1', () {
           expect(contrast(e.value.$1, e.value.$2), greaterThanOrEqualTo(4.5));
@@ -60,6 +70,11 @@ void main() {
       }
       test('$name icons: deck teal ≥ 3:1 on surface', () {
         expect(contrast(AppColors.primary, s.surface), greaterThanOrEqualTo(3));
+      });
+      test('$name icons: tile accents ≥ 3:1 on their tile', () {
+        for (final t in sem.tiles) {
+          expect(contrast(t.accent, t.background), greaterThanOrEqualTo(3));
+        }
       });
     }
 
@@ -92,6 +107,7 @@ void main() {
       tester.view.devicePixelRatio = 2.625;
       addTearDown(tester.view.reset);
       await pumpScreen(tester, const GalleryScreen());
+      await precacheVisibleImages(tester);
       await expectLater(
         find.byType(GalleryScreen),
         matchesGoldenFile('goldens/gallery_light.png'),

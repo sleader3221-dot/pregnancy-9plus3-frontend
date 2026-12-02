@@ -1439,6 +1439,558 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You have not allowed reminders. You can allow them in the Privacy centre.'**
   String get remindersConsentOff;
+
+  /// No description provided for @navHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get navHome;
+
+  /// No description provided for @navJourney.
+  ///
+  /// In en, this message translates to:
+  /// **'Journey'**
+  String get navJourney;
+
+  /// No description provided for @navLog.
+  ///
+  /// In en, this message translates to:
+  /// **'Log'**
+  String get navLog;
+
+  /// No description provided for @navBaby.
+  ///
+  /// In en, this message translates to:
+  /// **'Baby'**
+  String get navBaby;
+
+  /// No description provided for @navMore.
+  ///
+  /// In en, this message translates to:
+  /// **'More'**
+  String get navMore;
+
+  /// No description provided for @wordmarkPregnancy.
+  ///
+  /// In en, this message translates to:
+  /// **'Pregnancy'**
+  String get wordmarkPregnancy;
+
+  /// No description provided for @welcomeTagline.
+  ///
+  /// In en, this message translates to:
+  /// **'Healthy mother. Happy baby.\nA healthier tomorrow.'**
+  String get welcomeTagline;
+
+  /// No description provided for @welcomeJourney.
+  ///
+  /// In en, this message translates to:
+  /// **'From 9 months of pregnancy to 3 years of your child\'s growth'**
+  String get welcomeJourney;
+
+  /// No description provided for @getStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Get started'**
+  String get getStarted;
+
+  /// No description provided for @homeSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A healthy journey together'**
+  String get homeSubtitle;
+
+  /// No description provided for @trimesterInBrackets.
+  ///
+  /// In en, this message translates to:
+  /// **'({trimester})'**
+  String trimesterInBrackets(String trimester);
+
+  /// No description provided for @seeBabyGrowth.
+  ///
+  /// In en, this message translates to:
+  /// **'See baby growth'**
+  String get seeBabyGrowth;
+
+  /// No description provided for @weekProgressLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Pregnancy progress: week {week} of 40'**
+  String weekProgressLabel(int week);
+
+  /// No description provided for @careOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'Your care overview'**
+  String get careOverview;
+
+  /// No description provided for @tileLogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Log BP & weight'**
+  String get tileLogTitle;
+
+  /// No description provided for @tileLogBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Track your health'**
+  String get tileLogBody;
+
+  /// No description provided for @tileNutritionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Nutrition & diet'**
+  String get tileNutritionTitle;
+
+  /// No description provided for @tileNutritionBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Eat well this week'**
+  String get tileNutritionBody;
+
+  /// No description provided for @tileCarePlanTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Care plan'**
+  String get tileCarePlanTitle;
+
+  /// No description provided for @tileCarePlanBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Visits & checks'**
+  String get tileCarePlanBody;
+
+  /// No description provided for @tileBabyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Know your baby'**
+  String get tileBabyTitle;
+
+  /// No description provided for @tileBabyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Growth & milestones'**
+  String get tileBabyBody;
+
+  /// No description provided for @visitDateLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Date: {date}'**
+  String visitDateLine(String date);
+
+  /// No description provided for @inDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{days, plural, =0{today} =1{tomorrow} other{in {days} days}}'**
+  String inDays(int days);
+
+  /// No description provided for @view.
+  ///
+  /// In en, this message translates to:
+  /// **'View'**
+  String get view;
+
+  /// No description provided for @dailyTip.
+  ///
+  /// In en, this message translates to:
+  /// **'Your daily tip'**
+  String get dailyTip;
+
+  /// No description provided for @todayCheckIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s check-in'**
+  String get todayCheckIn;
+
+  /// No description provided for @quickBabyDevelopment.
+  ///
+  /// In en, this message translates to:
+  /// **'Baby development'**
+  String get quickBabyDevelopment;
+
+  /// No description provided for @quickNutrition.
+  ///
+  /// In en, this message translates to:
+  /// **'Nutrition guide'**
+  String get quickNutrition;
+
+  /// No description provided for @quickVaccines.
+  ///
+  /// In en, this message translates to:
+  /// **'Vaccination schedule'**
+  String get quickVaccines;
+
+  /// No description provided for @seeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'See all'**
+  String get seeAll;
+
+  /// No description provided for @getHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Get help'**
+  String get getHelp;
+
+  /// No description provided for @supportNotDiagnosis.
+  ///
+  /// In en, this message translates to:
+  /// **'Support • not diagnosis'**
+  String get supportNotDiagnosis;
+
+  /// No description provided for @profileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My profile'**
+  String get profileTitle;
+
+  /// No description provided for @momToBe.
+  ///
+  /// In en, this message translates to:
+  /// **'Mom-to-be'**
+  String get momToBe;
+
+  /// No description provided for @statWeeks.
+  ///
+  /// In en, this message translates to:
+  /// **'Weeks'**
+  String get statWeeks;
+
+  /// No description provided for @statWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight'**
+  String get statWeight;
+
+  /// No description provided for @statDaysToGo.
+  ///
+  /// In en, this message translates to:
+  /// **'Days to go'**
+  String get statDaysToGo;
+
+  /// No description provided for @weightKg.
+  ///
+  /// In en, this message translates to:
+  /// **'{kg} kg'**
+  String weightKg(String kg);
+
+  /// No description provided for @healthBackground.
+  ///
+  /// In en, this message translates to:
+  /// **'Health background (as reported)'**
+  String get healthBackground;
+
+  /// No description provided for @nothingRecorded.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing recorded'**
+  String get nothingRecorded;
+
+  /// No description provided for @careTeam.
+  ///
+  /// In en, this message translates to:
+  /// **'My care team'**
+  String get careTeam;
+
+  /// No description provided for @careTeamEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Add the people you would call in an emergency.'**
+  String get careTeamEmpty;
+
+  /// No description provided for @moreSection.
+  ///
+  /// In en, this message translates to:
+  /// **'More'**
+  String get moreSection;
+
+  /// No description provided for @journeyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your journey'**
+  String get journeyTitle;
+
+  /// No description provided for @journeySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The app changes its guidance as your family moves through life stages.'**
+  String get journeySubtitle;
+
+  /// No description provided for @journeyPregnancyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Week-by-week & trimester'**
+  String get journeyPregnancyBody;
+
+  /// No description provided for @journeyBirthBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Birth details & transition'**
+  String get journeyBirthBody;
+
+  /// No description provided for @journeyInfantBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Vaccines, feeding, growth'**
+  String get journeyInfantBody;
+
+  /// No description provided for @journeyToddlerBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Milestones, safety, routine'**
+  String get journeyToddlerBody;
+
+  /// No description provided for @youAreHere.
+  ///
+  /// In en, this message translates to:
+  /// **'You are here'**
+  String get youAreHere;
+
+  /// No description provided for @weekByWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Week by week'**
+  String get weekByWeek;
+
+  /// No description provided for @carePlanBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Visit calendar and reminders'**
+  String get carePlanBody;
+
+  /// No description provided for @logTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'How are you today?'**
+  String get logTitle;
+
+  /// No description provided for @logSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Track your daily health and wellness'**
+  String get logSubtitle;
+
+  /// No description provided for @bpAndWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Blood pressure & weight'**
+  String get bpAndWeight;
+
+  /// No description provided for @bpLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'BP'**
+  String get bpLabel;
+
+  /// No description provided for @bpUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'mmHg'**
+  String get bpUnit;
+
+  /// No description provided for @bpValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{systolic}/{diastolic}'**
+  String bpValue(int systolic, int diastolic);
+
+  /// No description provided for @weightLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight'**
+  String get weightLabel;
+
+  /// No description provided for @systolicLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Upper number (systolic)'**
+  String get systolicLabel;
+
+  /// No description provided for @diastolicLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Lower number (diastolic)'**
+  String get diastolicLabel;
+
+  /// No description provided for @weightKgLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight in kg'**
+  String get weightKgLabel;
+
+  /// No description provided for @tapToAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to add'**
+  String get tapToAdd;
+
+  /// No description provided for @invalidNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Please check this number.'**
+  String get invalidNumber;
+
+  /// No description provided for @anySymptoms.
+  ///
+  /// In en, this message translates to:
+  /// **'Any symptoms?'**
+  String get anySymptoms;
+
+  /// No description provided for @urgentSymptoms.
+  ///
+  /// In en, this message translates to:
+  /// **'Urgent signs…'**
+  String get urgentSymptoms;
+
+  /// No description provided for @moodEnergy.
+  ///
+  /// In en, this message translates to:
+  /// **'Mood & energy'**
+  String get moodEnergy;
+
+  /// No description provided for @moodHappy.
+  ///
+  /// In en, this message translates to:
+  /// **'Happy'**
+  String get moodHappy;
+
+  /// No description provided for @moodCalm.
+  ///
+  /// In en, this message translates to:
+  /// **'Calm'**
+  String get moodCalm;
+
+  /// No description provided for @moodTired.
+  ///
+  /// In en, this message translates to:
+  /// **'Tired'**
+  String get moodTired;
+
+  /// No description provided for @moodSad.
+  ///
+  /// In en, this message translates to:
+  /// **'Sad'**
+  String get moodSad;
+
+  /// No description provided for @sleepLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Sleep'**
+  String get sleepLabel;
+
+  /// No description provided for @sleepHours.
+  ///
+  /// In en, this message translates to:
+  /// **'{hours} h'**
+  String sleepHours(int hours);
+
+  /// No description provided for @waterLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Water'**
+  String get waterLabel;
+
+  /// No description provided for @waterGlasses.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{No glasses yet} =1{1 glass} other{{count} glasses}}'**
+  String waterGlasses(int count);
+
+  /// No description provided for @glassNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Glass {number}'**
+  String glassNumber(int number);
+
+  /// No description provided for @saveLog.
+  ///
+  /// In en, this message translates to:
+  /// **'Save today\'s log'**
+  String get saveLog;
+
+  /// No description provided for @logSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved. Thank you for checking in.'**
+  String get logSaved;
+
+  /// No description provided for @logEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Add at least one entry to save.'**
+  String get logEmpty;
+
+  /// No description provided for @bpContactClinicTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact your clinic today'**
+  String get bpContactClinicTitle;
+
+  /// No description provided for @lastReading.
+  ///
+  /// In en, this message translates to:
+  /// **'Last: {value} · {date}'**
+  String lastReading(String value, String date);
+
+  /// No description provided for @babyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Know your baby'**
+  String get babyTitle;
+
+  /// No description provided for @afterBirth.
+  ///
+  /// In en, this message translates to:
+  /// **'After birth'**
+  String get afterBirth;
+
+  /// No description provided for @vaccineSchedule.
+  ///
+  /// In en, this message translates to:
+  /// **'Vaccination schedule'**
+  String get vaccineSchedule;
+
+  /// No description provided for @vaccineTrackerNote.
+  ///
+  /// In en, this message translates to:
+  /// **'A personal tracker. Your MCP / vaccination card is the official record.'**
+  String get vaccineTrackerNote;
+
+  /// No description provided for @inPregnancy.
+  ///
+  /// In en, this message translates to:
+  /// **'In pregnancy'**
+  String get inPregnancy;
+
+  /// No description provided for @atBirth.
+  ///
+  /// In en, this message translates to:
+  /// **'At birth'**
+  String get atBirth;
+
+  /// No description provided for @growthAfterBirth.
+  ///
+  /// In en, this message translates to:
+  /// **'Growth and milestone tracking starts after your baby is born.'**
+  String get growthAfterBirth;
+
+  /// No description provided for @endemicNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Only in some districts'**
+  String get endemicNote;
+
+  /// No description provided for @weekShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Week'**
+  String get weekShort;
+
+  /// No description provided for @careProfileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Create your care profile'**
+  String get careProfileTitle;
 }
 
 class _AppLocalizationsDelegate

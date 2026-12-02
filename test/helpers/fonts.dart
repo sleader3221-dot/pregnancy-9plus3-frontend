@@ -9,6 +9,12 @@ Future<void> loadAppFonts() async {
   if (_loaded) return;
   _loaded = true;
   const families = {
+    'Poppins': [
+      'Poppins-Regular',
+      'Poppins-Medium',
+      'Poppins-SemiBold',
+      'Poppins-Bold',
+    ],
     'NotoSans': ['NotoSans-Regular', 'NotoSans-SemiBold', 'NotoSans-Bold'],
     'NotoSansKannada': ['NotoSansKannada-Regular', 'NotoSansKannada-Bold'],
     'NotoSansDevanagari': [

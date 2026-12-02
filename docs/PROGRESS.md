@@ -63,6 +63,17 @@ permission asked at first need · manifest boot receivers + desugaring · unit +
 ## Phase 11 — Hardening (a11y, performance, release config)
 - [ ] done
 
+## UI revamp — match the deck's app mock-ups (slides 2 and 19)
+- [x] Palette sampled from the mock-ups (rose / plum / blush, pastel tiles), contrast-checked (AppPalette, SemanticColors)
+- [x] Poppins bundled (OFL) with Noto fallbacks for kn/hi/ur
+- [x] Deck art extracted (`tool/extract_deck_art.py`): 7 glossy icons, mother+baby emblem, hero family, baby-in-womb
+- [x] Bottom nav shell: Home · Journey · Log · Baby · More (StatefulShellRoute, no transitions)
+- [x] Welcome page, Home (week hero, next visit, care overview, daily tip, quick access, red-flag card)
+- [x] Journey (week strip, this week, stage stepper), Log (BP/weight, symptoms, mood, sleep, water; SPEC 7.5 prompts)
+- [x] Baby (baby this week, UIP schedule as personal tracker — S6), More (profile, stats, care team, links)
+- [x] Week card, warning signs and onboarding restyled; S1–S9 still hold
+- [x] Tests: nav, a11y and footer on every tab, danger audit, log prompts, domain tests; 8 screen goldens + gallery
+
 ## Final Release
 - [ ] check_content, analyze, test, integration_test all pass
 - [ ] release signing (keystore outside repo)

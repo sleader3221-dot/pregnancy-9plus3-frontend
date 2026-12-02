@@ -146,3 +146,20 @@ Future<void> settle(WidgetTester tester) async {
   }
   await tester.pumpAndSettle();
 }
+
+/// Scrolls the screen's main list until [finder] is on screen, then lays the
+/// frame out so taps land on the new position. `scrollUntilVisible` stops
+/// once the widget is built (it may still be in the cache extent) and does
+/// not pump after its final `ensureVisible`.
+Future<void> scrollTo(
+  WidgetTester tester,
+  Finder finder, {
+  double delta = 250,
+}) async {
+  await tester.scrollUntilVisible(
+    finder,
+    delta,
+    scrollable: find.byType(Scrollable).first,
+  );
+  await tester.pumpAndSettle();
+}
