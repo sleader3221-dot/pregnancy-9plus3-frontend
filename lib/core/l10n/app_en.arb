@@ -1,9 +1,52 @@
 {
   "@@locale": "en",
   "appTitle": "9+3 Care",
-  "@appTitle": {"description": "App name shown in the launcher and title bar"},
+  "@appTitle": {
+    "description": "App name shown in the launcher and title bar"
+  },
   "warningSignsTitle": "Warning signs",
-  "@warningSignsTitle": {"description": "Persistent entry to the urgent warning-signs screen"},
+  "@warningSignsTitle": {
+    "description": "Persistent entry to the urgent warning-signs screen"
+  },
   "homeTitle": "Home",
-  "@homeTitle": {"description": "Home tab label"}
+  "@homeTitle": {
+    "description": "Home tab label"
+  },
+  "footerDisclaimer": "Educational information, not a diagnosis. Follow your doctor, nurse or ASHA's advice.",
+  "pendingClinicalReview": "Pending clinical review",
+  "doNotWaitTitle": "Do not wait for the app",
+  "doNotWaitBody": "Go to the hospital or call now.",
+  "warningSignsCardBody": "Bleeding, severe pain, fits, fever and other urgent signs. Opens instantly, even offline.",
+  "openWarningSigns": "Open warning signs",
+  "galleryTitle": "Component gallery",
+  "statusGiven": "Given",
+  "statusDue": "Due",
+  "statusOverdue": "Overdue",
+  "statusUpcoming": "Upcoming",
+  "statusNotApplicable": "Not applicable",
+  "primaryAction": "Primary action",
+  "secondaryAction": "Secondary action",
+  "sampleOverline": "Section label",
+  "sampleTitle": "Card title",
+  "sampleBody": "Body text is at least 16 sp and wraps at 200 % text scale.",
+  "stagePregnancyLabel": "Pregnancy",
+  "stageBirthLabel": "Birth",
+  "stageInfantLabel": "0–12 months",
+  "stageToddlerLabel": "1–3 years",
+  "callNumber": "Call {number}",
+  "@callNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "callContact": "Call {name}",
+  "@callContact": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
 }

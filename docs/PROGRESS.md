@@ -13,7 +13,11 @@ gen-l10n (en/kn/hi/ur) · go_router (warning signs = no transition) · smoke + d
 - [x] done
 
 ## Phase 2 — Design system (pptx extraction → tokens → theme → /gallery + contrast test)
-- [ ] done
+Plan: tool/extract_pptx_theme.dart → design/tokens.json + app_colors.dart · Noto fonts bundled ·
+AppTheme light/dark + SemanticColors (danger, caution, stage tints) · shared widgets (TintCard,
+WarningSurface, footer, ReviewBadge, StatusPill, AppScaffold) · /gallery · contrast + danger-audit + golden.
+No Android device yet: visual check done on golden render (test/widget/goldens/gallery_light.png).
+- [x] done
 
 ## Phase 3 — Content pipeline (PDF → weeks JSON + shared blocks, warning signs, UIP config, validator)
 - [ ] done

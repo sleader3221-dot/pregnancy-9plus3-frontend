@@ -119,6 +119,144 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Home'**
   String get homeTitle;
+
+  /// No description provided for @footerDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Educational information, not a diagnosis. Follow your doctor, nurse or ASHA\'s advice.'**
+  String get footerDisclaimer;
+
+  /// No description provided for @pendingClinicalReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending clinical review'**
+  String get pendingClinicalReview;
+
+  /// No description provided for @doNotWaitTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Do not wait for the app'**
+  String get doNotWaitTitle;
+
+  /// No description provided for @doNotWaitBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to the hospital or call now.'**
+  String get doNotWaitBody;
+
+  /// No description provided for @warningSignsCardBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Bleeding, severe pain, fits, fever and other urgent signs. Opens instantly, even offline.'**
+  String get warningSignsCardBody;
+
+  /// No description provided for @openWarningSigns.
+  ///
+  /// In en, this message translates to:
+  /// **'Open warning signs'**
+  String get openWarningSigns;
+
+  /// No description provided for @galleryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Component gallery'**
+  String get galleryTitle;
+
+  /// No description provided for @statusGiven.
+  ///
+  /// In en, this message translates to:
+  /// **'Given'**
+  String get statusGiven;
+
+  /// No description provided for @statusDue.
+  ///
+  /// In en, this message translates to:
+  /// **'Due'**
+  String get statusDue;
+
+  /// No description provided for @statusOverdue.
+  ///
+  /// In en, this message translates to:
+  /// **'Overdue'**
+  String get statusOverdue;
+
+  /// No description provided for @statusUpcoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming'**
+  String get statusUpcoming;
+
+  /// No description provided for @statusNotApplicable.
+  ///
+  /// In en, this message translates to:
+  /// **'Not applicable'**
+  String get statusNotApplicable;
+
+  /// No description provided for @primaryAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Primary action'**
+  String get primaryAction;
+
+  /// No description provided for @secondaryAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Secondary action'**
+  String get secondaryAction;
+
+  /// No description provided for @sampleOverline.
+  ///
+  /// In en, this message translates to:
+  /// **'Section label'**
+  String get sampleOverline;
+
+  /// No description provided for @sampleTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Card title'**
+  String get sampleTitle;
+
+  /// No description provided for @sampleBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Body text is at least 16 sp and wraps at 200 % text scale.'**
+  String get sampleBody;
+
+  /// No description provided for @stagePregnancyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Pregnancy'**
+  String get stagePregnancyLabel;
+
+  /// No description provided for @stageBirthLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Birth'**
+  String get stageBirthLabel;
+
+  /// No description provided for @stageInfantLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'0–12 months'**
+  String get stageInfantLabel;
+
+  /// No description provided for @stageToddlerLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'1–3 years'**
+  String get stageToddlerLabel;
+
+  /// No description provided for @callNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Call {number}'**
+  String callNumber(String number);
+
+  /// No description provided for @callContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Call {name}'**
+  String callContact(String name);
 }
 
 class _AppLocalizationsDelegate

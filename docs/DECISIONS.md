@@ -7,3 +7,11 @@
    plugins that still use the legacy library.
 3. **No Riverpod/freezed code generation** — hand-written providers (Riverpod 3 `Notifier`/`Provider`)
    and small immutable model classes. Fewer generated files, faster builds; Drift still uses build_runner.
+4. **Fonts: Noto Sans instead of Aptos** — the deck uses Aptos (Microsoft licence, not redistributable).
+   Noto Sans + Noto Sans Kannada/Devanagari + Noto Naskh Arabic (OFL) are bundled in assets/fonts.
+5. **Accessible tones of deck colours** — deck teal `#1A9991` is 3.1–3.5:1 on the deck tints, below the
+   4.5:1 body-text rule. `tool/extract_pptx_theme.dart` keeps the exact deck values *and* derives
+   same-hue darker tones (`primaryAccessible` etc.) used for text and filled buttons. Exact teal is used
+   for icons/indicators (≥3:1). Coral is decorative only (its accessible tone is too close to danger red).
+6. **Danger colour** — the deck has no red; the spec fallback `#C62828` is used, only inside
+   `WarningSurface` widgets (enforced by a widget-tree test). Form validation errors use dark amber.
