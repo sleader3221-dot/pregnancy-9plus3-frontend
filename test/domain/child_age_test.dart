@@ -19,10 +19,14 @@ void main() {
       expect((y.unit, y.years, y.remainderMonths), (AgeUnit.yearsMonths, 2, 3));
     });
 
-    test('whole months respect month ends', () {
+    test('whole months respect month ends (clamped to the month end)', () {
+      expect(
+        wholeMonthsBetween(LocalDate(2026, 1, 31), LocalDate(2026, 2, 27)),
+        0,
+      );
       expect(
         wholeMonthsBetween(LocalDate(2026, 1, 31), LocalDate(2026, 2, 28)),
-        0,
+        1,
       );
       expect(
         wholeMonthsBetween(LocalDate(2026, 1, 31), LocalDate(2026, 3, 1)),
