@@ -20,7 +20,11 @@ No Android device yet: visual check done on golden render (test/widget/goldens/g
 - [x] done
 
 ## Phase 3 — Content pipeline (PDF → weeks JSON + shared blocks, warning signs, UIP config, validator)
-- [ ] done
+Plan: tool/pdf_to_content.py (faithful copy, shared blocks verified identical across weeks) ·
+warning_signs (PDF p.43 + SPEC drafts) · symptoms · UIP/ANC/BP/emergency config · vaccine labels ·
+content_validator.dart (pure Dart) + tool/check_content.dart (release gate, --demo) · ContentCatalog loader.
+Gaps flagged TODO(clinical): postnatal text, milestones, UIP windows/limits, helpline, PNC timings.
+- [x] done
 
 ## Phase 4 — Encrypted DB + repositories + migration test
 - [ ] done

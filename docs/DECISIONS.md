@@ -15,3 +15,8 @@
    for icons/indicators (≥3:1). Coral is decorative only (its accessible tone is too close to danger red).
 6. **Danger colour** — the deck has no red; the spec fallback `#C62828` is used, only inside
    `WarningSurface` widgets (enforced by a widget-tree test). Form validation errors use dark amber.
+7. **PDF converter in Python** — `tool/pdf_to_content.py` (PyMuPDF) is a one-off build-time tool; Dart has no
+   maintained PDF text extractor. Its output JSON is committed; the app never reads the PDF.
+8. **UIP schema: months as well as days** — doses due "at 9 months" use `dueAgeMonths`/`windowEndMonths`
+   (calendar months via `LocalDate.addMonths`) instead of an approximate day count. Day fields still work.
+9. **All content preloaded at start-up** (`ContentCatalog`) so warning signs render on the first frame.

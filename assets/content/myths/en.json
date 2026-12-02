@@ -1,0 +1,33 @@
+{
+  "version": "2026-12-01",
+  "source": "pregnancy_week_by_week.pdf",
+  "requires_clinician_review": true,
+  "translation_reviewed": true,
+  "title": "Common myths — simple facts",
+  "items": [
+    {
+      "myth": "You must eat for two.",
+      "fact": "Choose nutritious food and follow your clinician's advice about healthy weight gain."
+    },
+    {
+      "myth": "Saffron or a special food changes the baby's skin colour.",
+      "fact": "No food can guarantee skin colour."
+    },
+    {
+      "myth": "Every pregnant woman needs a scan every month.",
+      "fact": "Scans are planned according to pregnancy stage and medical need."
+    },
+    {
+      "myth": "All pregnant women need bed rest.",
+      "fact": "Gentle activity is usually helpful when pregnancy is uncomplicated."
+    },
+    {
+      "myth": "Baby movements naturally reduce because the baby has less space.",
+      "fact": "A reduction in movement needs prompt assessment."
+    },
+    {
+      "myth": "Castor oil or herbs safely start labour.",
+      "fact": "Do not try home methods to induce labour."
+    }
+  ]
+}

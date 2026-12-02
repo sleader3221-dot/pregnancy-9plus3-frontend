@@ -1,0 +1,321 @@
+{
+  "version": "2026-12-01",
+  "requires_clinician_review": true,
+  "source": "SPEC 8.3 seed — verify against the latest MoHFW National Immunisation Schedule",
+  "_todo": [
+    "TODO(clinical): windowEndDays/windowEndMonths for doses without a stated window (birth BCG/OPV-0, 6/10/14-week doses). Until set, a dose is shown overdue from the day after its due date.",
+    "TODO(clinical): upperAgeLimitDays for each dose.",
+    "TODO(clinical): minIntervalDays for booster dependencies (PCV booster, MR-2, JE-2, DPT B1, OPV booster, Vitamin A).",
+    "TODO(clinical): route (display only) for each dose.",
+    "TODO(clinical): list of JE-endemic districts (until then the family answers 'JE offered in my district')."
+  ],
+  "upcoming_days": 14,
+  "track_until_months": 36,
+  "doses": [
+    {
+      "code": "td1",
+      "labelKey": "vaccine_td1",
+      "target": "pregnancy",
+      "dueGestationDays": 0,
+      "condition": "no_td_last_3_years",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "td2",
+      "labelKey": "vaccine_td2",
+      "target": "pregnancy",
+      "dueGestationDays": 0,
+      "dependsOn": "td1",
+      "minIntervalDays": 28,
+      "condition": "no_td_last_3_years",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "td_booster",
+      "labelKey": "vaccine_td_booster",
+      "target": "pregnancy",
+      "dueGestationDays": 0,
+      "condition": "td_last_3_years",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "bcg",
+      "labelKey": "vaccine_bcg",
+      "target": "child",
+      "dueAgeDays": 0,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "opv0",
+      "labelKey": "vaccine_opv0",
+      "target": "child",
+      "dueAgeDays": 0,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "hepb_birth",
+      "labelKey": "vaccine_hepb_birth",
+      "target": "child",
+      "dueAgeDays": 0,
+      "windowEndDays": 1,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "penta1",
+      "labelKey": "vaccine_penta1",
+      "target": "child",
+      "dueAgeDays": 42,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "opv1",
+      "labelKey": "vaccine_opv1",
+      "target": "child",
+      "dueAgeDays": 42,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "rota1",
+      "labelKey": "vaccine_rota1",
+      "target": "child",
+      "dueAgeDays": 42,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "penta2",
+      "labelKey": "vaccine_penta2",
+      "target": "child",
+      "dueAgeDays": 70,
+      "dependsOn": "penta1",
+      "minIntervalDays": 28,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "opv2",
+      "labelKey": "vaccine_opv2",
+      "target": "child",
+      "dueAgeDays": 70,
+      "dependsOn": "opv1",
+      "minIntervalDays": 28,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "rota2",
+      "labelKey": "vaccine_rota2",
+      "target": "child",
+      "dueAgeDays": 70,
+      "dependsOn": "rota1",
+      "minIntervalDays": 28,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "penta3",
+      "labelKey": "vaccine_penta3",
+      "target": "child",
+      "dueAgeDays": 98,
+      "dependsOn": "penta2",
+      "minIntervalDays": 28,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "opv3",
+      "labelKey": "vaccine_opv3",
+      "target": "child",
+      "dueAgeDays": 98,
+      "dependsOn": "opv2",
+      "minIntervalDays": 28,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "rota3",
+      "labelKey": "vaccine_rota3",
+      "target": "child",
+      "dueAgeDays": 98,
+      "dependsOn": "rota2",
+      "minIntervalDays": 28,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "fipv1",
+      "labelKey": "vaccine_fipv1",
+      "target": "child",
+      "dueAgeDays": 42,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "fipv2",
+      "labelKey": "vaccine_fipv2",
+      "target": "child",
+      "dueAgeDays": 98,
+      "dependsOn": "fipv1",
+      "minIntervalDays": 56,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "pcv1",
+      "labelKey": "vaccine_pcv1",
+      "target": "child",
+      "dueAgeDays": 42,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "pcv2",
+      "labelKey": "vaccine_pcv2",
+      "target": "child",
+      "dueAgeDays": 98,
+      "dependsOn": "pcv1",
+      "minIntervalDays": 56,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "mr1",
+      "labelKey": "vaccine_mr1",
+      "target": "child",
+      "dueAgeMonths": 9,
+      "windowEndMonths": 12,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "je1",
+      "labelKey": "vaccine_je1",
+      "target": "child",
+      "dueAgeMonths": 9,
+      "windowEndMonths": 12,
+      "endemicOnly": true,
+      "route": null
+    },
+    {
+      "code": "pcv_booster",
+      "labelKey": "vaccine_pcv_booster",
+      "target": "child",
+      "dueAgeMonths": 9,
+      "windowEndMonths": 12,
+      "dependsOn": "pcv2",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "vita1",
+      "labelKey": "vaccine_vita1",
+      "target": "child",
+      "dueAgeMonths": 9,
+      "windowEndMonths": 12,
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "mr2",
+      "labelKey": "vaccine_mr2",
+      "target": "child",
+      "dueAgeMonths": 16,
+      "windowEndMonths": 24,
+      "dependsOn": "mr1",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "je2",
+      "labelKey": "vaccine_je2",
+      "target": "child",
+      "dueAgeMonths": 16,
+      "windowEndMonths": 24,
+      "endemicOnly": true,
+      "dependsOn": "je1",
+      "route": null
+    },
+    {
+      "code": "dpt_b1",
+      "labelKey": "vaccine_dpt_b1",
+      "target": "child",
+      "dueAgeMonths": 16,
+      "windowEndMonths": 24,
+      "dependsOn": "penta3",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "opv_booster",
+      "labelKey": "vaccine_opv_booster",
+      "target": "child",
+      "dueAgeMonths": 16,
+      "windowEndMonths": 24,
+      "dependsOn": "opv3",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "vita2",
+      "labelKey": "vaccine_vita2",
+      "target": "child",
+      "dueAgeMonths": 16,
+      "windowEndMonths": 24,
+      "dependsOn": "vita1",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "vita3",
+      "labelKey": "vaccine_vita3",
+      "target": "child",
+      "dueAgeMonths": 22,
+      "dependsOn": "vita2",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "vita4",
+      "labelKey": "vaccine_vita4",
+      "target": "child",
+      "dueAgeMonths": 28,
+      "dependsOn": "vita3",
+      "endemicOnly": false,
+      "route": null
+    },
+    {
+      "code": "vita5",
+      "labelKey": "vaccine_vita5",
+      "target": "child",
+      "dueAgeMonths": 34,
+      "dependsOn": "vita4",
+      "endemicOnly": false,
+      "route": null
+    }
+  ],
+  "next_steps": [
+    {
+      "code": "dpt_b2",
+      "labelKey": "vaccine_dpt_b2",
+      "ageYears": 5
+    },
+    {
+      "code": "td_10",
+      "labelKey": "vaccine_td_10",
+      "ageYears": 10
+    },
+    {
+      "code": "td_16",
+      "labelKey": "vaccine_td_16",
+      "ageYears": 16
+    }
+  ]
+}

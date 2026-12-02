@@ -1,0 +1,16 @@
+{
+  "version": "2026-12-01",
+  "requires_clinician_review": true,
+  "source": "SPEC 7.5 seed values for clinician review",
+  "contact_clinic_today": {
+    "systolic_at_least": 140,
+    "diastolic_at_least": 90
+  },
+  "urgent": {
+    "systolic_at_least": 160,
+    "diastolic_at_least": 110
+  },
+  "urgent_with_symptom_codes": [
+    "preg_headache_vision"
+  ]
+}

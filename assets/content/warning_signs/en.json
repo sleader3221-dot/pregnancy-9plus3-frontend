@@ -1,0 +1,146 @@
+{
+  "version": "2026-12-01",
+  "requires_clinician_review": true,
+  "translation_reviewed": true,
+  "lists": {
+    "pregnancy": {
+      "source": "pregnancy_week_by_week.pdf p.43; 'seizures' from SPEC 8.2 / deck slide 12",
+      "requires_clinician_review": true,
+      "title": "When should I go to the hospital?",
+      "intro": "Go to the hospital or contact your maternity unit urgently if you have:",
+      "items": [
+        {
+          "code": "preg_bleeding",
+          "text": "Vaginal bleeding."
+        },
+        {
+          "code": "preg_abdominal_pain",
+          "text": "Severe or persistent abdominal pain."
+        },
+        {
+          "code": "preg_fluid_leak",
+          "text": "A gush or continuous trickle of fluid from the vagina."
+        },
+        {
+          "code": "preg_reduced_movement",
+          "text": "Baby moving less than usual or not moving, once you have an established movement pattern."
+        },
+        {
+          "code": "preg_headache_vision",
+          "text": "Severe headache, blurred vision, sudden swelling of face/hands or pain under the ribs."
+        },
+        {
+          "code": "preg_fever_faint_chest",
+          "text": "Fever of 38°C or more, fainting, chest pain or severe breathlessness."
+        },
+        {
+          "code": "preg_preterm_contractions",
+          "text": "Regular painful contractions before 37 weeks, or any concern that labour has started."
+        },
+        {
+          "code": "preg_seizures",
+          "text": "Seizures (fits).",
+          "requires_clinician_review": true
+        }
+      ]
+    },
+    "postnatal_mother": {
+      "source": "SPEC 8.2 draft list (requires clinician review)",
+      "requires_clinician_review": true,
+      "title": "After birth: when should I get help now?",
+      "intro": "Go to the hospital or call for help now if the mother has:",
+      "items": [
+        {
+          "code": "pn_heavy_bleeding",
+          "text": "Heavy bleeding or large clots."
+        },
+        {
+          "code": "pn_fever_discharge",
+          "text": "Fever or foul-smelling discharge."
+        },
+        {
+          "code": "pn_headache_vision",
+          "text": "Severe headache or vision changes."
+        },
+        {
+          "code": "pn_fits",
+          "text": "Fits."
+        },
+        {
+          "code": "pn_abdominal_pain",
+          "text": "Severe abdominal pain."
+        },
+        {
+          "code": "pn_breathing",
+          "text": "Breathing difficulty."
+        },
+        {
+          "code": "pn_leg_swelling",
+          "text": "A painful, swollen leg."
+        },
+        {
+          "code": "pn_breast_fever",
+          "text": "A red, painful breast with fever."
+        },
+        {
+          "code": "pn_self_harm",
+          "text": "Thoughts of self-harm or of harming the baby.",
+          "mental_health": true
+        },
+        {
+          "code": "pn_unable_to_cope",
+          "text": "Feeling unable to cope.",
+          "mental_health": true
+        }
+      ]
+    },
+    "newborn_child": {
+      "source": "SPEC 8.2 draft list, to align with IMNCI (requires clinician review)",
+      "requires_clinician_review": true,
+      "title": "Baby or child: when should I get help now?",
+      "intro": "Take your baby or child to the hospital now if you notice:",
+      "items": [
+        {
+          "code": "nb_not_feeding",
+          "text": "Not feeding well."
+        },
+        {
+          "code": "nb_convulsions",
+          "text": "Convulsions (fits)."
+        },
+        {
+          "code": "nb_fast_breathing",
+          "text": "Fast or difficult breathing."
+        },
+        {
+          "code": "nb_chest_indrawing",
+          "text": "Chest indrawing (the lower chest pulls in when breathing)."
+        },
+        {
+          "code": "nb_fever_cold",
+          "text": "Fever, or feels cold to touch."
+        },
+        {
+          "code": "nb_sleepy",
+          "text": "Very sleepy or hard to wake."
+        },
+        {
+          "code": "nb_jaundice",
+          "text": "Yellow palms or soles, or yellow skin in the first day of life."
+        },
+        {
+          "code": "nb_umbilical",
+          "text": "Redness or pus around the umbilical cord."
+        },
+        {
+          "code": "nb_vomiting",
+          "text": "Vomiting everything."
+        },
+        {
+          "code": "nb_blood_stool",
+          "text": "Blood in the stool."
+        }
+      ]
+    }
+  }
+}

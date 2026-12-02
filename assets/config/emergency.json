@@ -1,0 +1,7 @@
+{
+  "version": "2026-12-01",
+  "requires_clinician_review": true,
+  "emergency_number": "108",
+  "_todo": "TODO(clinical): confirm the local emergency number and add the mental-health helpline number after review.",
+  "mental_health_helpline": null
+}

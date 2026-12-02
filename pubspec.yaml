@@ -82,7 +82,14 @@ flutter:
   generate: true
   uses-material-design: true
   assets:
-    - assets/content/
+    - assets/content/weeks/
+    - assets/content/shared_blocks/
+    - assets/content/warning_signs/
+    - assets/content/symptoms/
+    - assets/content/myths/
+    - assets/content/vaccines/
+    - assets/content/postnatal/
+    - assets/content/milestones/
     - assets/config/
   fonts:
     - family: NotoSans

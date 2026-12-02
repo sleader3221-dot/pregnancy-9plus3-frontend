@@ -1,0 +1,288 @@
+{
+  "version": "2026-12-01",
+  "source": "pregnancy_week_by_week.pdf",
+  "requires_clinician_review": true,
+  "translation_reviewed": true,
+  "weeks": [
+    {
+      "week": 1,
+      "stage": "early",
+      "baby": "This is usually the week your period starts. Pregnancy is counted from the first day of this period, so a baby has not started developing yet.",
+      "body": "You may have period bleeding, cramps, backache, breast tenderness or tiredness.",
+      "checkups": "If you are planning pregnancy, consider a pre-pregnancy check-up. Review medicines and vaccinations with a health professional."
+    },
+    {
+      "week": 2,
+      "stage": "early",
+      "baby": "Your body may release an egg (ovulation) around this time. The exact day varies from woman to woman.",
+      "body": "Your period may be ending. Some women notice clear, stretchy discharge or a mild one-sided ovulation pain.",
+      "checkups": "If you are trying to conceive, ask about pre-pregnancy health and folic acid. An ultrasound cannot usually confirm pregnancy this early."
+    },
+    {
+      "week": 3,
+      "stage": "early",
+      "baby": "If an egg and sperm meet, they join to form the first tiny group of cells. It travels towards the womb. It is usually too early to see anything on a scan.",
+      "body": "You may not notice any change. Some women have mild bloating, breast tenderness or tiredness.",
+      "checkups": "A pregnancy test may still be too early. A routine scan is not useful yet. Ask a clinician promptly about any medicine exposure that could affect pregnancy."
+    },
+    {
+      "week": 4,
+      "stage": "early",
+      "baby": "The tiny developing pregnancy may attach to the lining of the womb. The pregnancy hormone (hCG) starts rising, and a home test may become positive around the missed period.",
+      "body": "You may miss your period. Breast tenderness, tiredness, mild cramps or nausea may begin.",
+      "checkups": "A home pregnancy test may be positive around the time your period is due. If positive, arrange your first antenatal appointment."
+    },
+    {
+      "week": 5,
+      "stage": "early",
+      "baby": "The tiny embryo is growing quickly. The early brain, spinal cord and heart structures begin forming.",
+      "body": "Nausea, vomiting, tiredness, breast tenderness and sensitivity to smells are common.",
+      "checkups": "Book your first antenatal visit if you have not already. Your clinic may arrange blood and urine tests."
+    },
+    {
+      "week": 6,
+      "stage": "early",
+      "baby": "The brain and early face are developing, and tiny arm and leg buds can be seen. Early heart activity may sometimes be seen on a vaginal ultrasound.",
+      "body": "You may feel nausea, tiredness, bloating, breast changes or need to pass urine more often.",
+      "checkups": "Your clinician may arrange an early scan if needed to check the pregnancy's location and development. It can still be too early to see everything."
+    },
+    {
+      "week": 7,
+      "stage": "early",
+      "baby": "The brain, face, arms and legs are developing quickly. The hands and feet are taking shape.",
+      "body": "Nausea, vomiting, constipation, bloating and tiredness may continue.",
+      "checkups": "Attend your booking visit and any planned scan or blood tests. Ask when your next appointment should be."
+    },
+    {
+      "week": 8,
+      "stage": "early",
+      "baby": "The main early body structures are forming. Fingers and toes are becoming clearer. At the end of this week, the developing baby is called a fetus.",
+      "body": "Pregnancy symptoms may continue. Some women feel very tired or nauseated; others have few symptoms.",
+      "checkups": "Complete the first antenatal checks recommended by your clinic. The timing of scans depends on your dates and health history."
+    },
+    {
+      "week": 9,
+      "stage": "early",
+      "baby": "The fetus is growing, and its arms, legs and facial features are becoming more recognisable. Important organs continue developing.",
+      "body": "Nausea and tiredness may continue. Constipation and frequent urination are also possible.",
+      "checkups": "Ask about first-trimester screening and the best time to have it."
+    },
+    {
+      "week": 10,
+      "stage": "early",
+      "baby": "The fingers and toes are more distinct. The elbows and facial features are developing, and the body is becoming more recognisable.",
+      "body": "You may still feel nauseated or tired. Some women begin to feel better around this time.",
+      "checkups": "Review your test results and discuss screening choices with your care team."
+    },
+    {
+      "week": 11,
+      "stage": "early",
+      "baby": "The face and fingers are developing further. The kidneys and other organs continue to grow.",
+      "body": "Symptoms may continue or slowly improve. Every pregnancy is different.",
+      "checkups": "The nuchal translucency (NT) scan and related screening are usually done between 11 weeks and 13 weeks plus 6 days."
+    },
+    {
+      "week": 12,
+      "stage": "early",
+      "baby": "The baby is moving, although you may not feel it yet. The arms, legs, face and skeleton are developing. This is an important time for first-trimester screening.",
+      "body": "Some women notice less nausea. You may still feel tired, constipated or occasionally dizzy.",
+      "checkups": "Complete the NT scan or other first-trimester screening within the recommended time window if you choose it."
+    },
+    {
+      "week": 13,
+      "stage": "early",
+      "baby": "The baby continues to grow and move. The body is becoming more balanced, and the early organs continue to mature.",
+      "body": "Your energy may improve. Mild stretching feelings in the lower tummy can happen as the womb grows.",
+      "checkups": "Discuss screening results with your clinician. Ask about the next routine visit and the anatomy scan."
+    },
+    {
+      "week": 14,
+      "stage": "middle",
+      "baby": "The baby can move its arms and legs. The face and neck are developing, and the second trimester begins around this time.",
+      "body": "Nausea may ease. You may notice your tummy changing, mild stretching pain or a blocked nose.",
+      "checkups": "Plan the detailed anatomy scan, usually done between 18 and 22 weeks."
+    },
+    {
+      "week": 15,
+      "stage": "middle",
+      "baby": "The bones and joints are developing. The baby practises swallowing and small sucking movements.",
+      "body": "Backache, constipation, heartburn or mild stretching pains may occur.",
+      "checkups": "Attend routine antenatal care and book the anatomy scan if it is not already arranged."
+    },
+    {
+      "week": 16,
+      "stage": "middle",
+      "baby": "The baby's movements are becoming more coordinated. Some mothers may begin to feel tiny flutters, but many feel them later.",
+      "body": "Some women feel tiny flutters. Backache, leg cramps or constipation may also occur.",
+      "checkups": "Continue routine antenatal visits. Not feeling movement yet can be normal at this stage."
+    },
+    {
+      "week": 17,
+      "stage": "middle",
+      "baby": "The skeleton is getting stronger. The baby continues practising swallowing and sucking.",
+      "body": "Your tummy is growing. You may notice backache, heartburn or leg cramps.",
+      "checkups": "Arrange or attend the detailed anatomy scan in the 18–22-week window."
+    },
+    {
+      "week": 18,
+      "stage": "middle",
+      "baby": "The baby is developing hearing and other senses. Some mothers begin to feel movement around this time.",
+      "body": "You may begin to feel the baby move. Backache, pelvic discomfort or heartburn can occur.",
+      "checkups": "The detailed anatomy scan is usually done around now. It checks the baby's body structures and placenta."
+    },
+    {
+      "week": 19,
+      "stage": "middle",
+      "baby": "A soft, protective coating called vernix and fine body hair called lanugo may develop. The senses continue to mature.",
+      "body": "Baby movements may become easier to notice. Some women have backache, constipation or leg cramps.",
+      "checkups": "Complete or review the anatomy scan if it has not yet been done."
+    },
+    {
+      "week": 20,
+      "stage": "middle",
+      "baby": "You are around the halfway point. The baby is growing and moving. The detailed anatomy scan is usually done between 18 and 22 weeks.",
+      "body": "You may feel the baby move, although some first-time mothers feel movement later. Backache and heartburn can occur.",
+      "checkups": "Complete or review the detailed anatomy scan. Your clinician may also check your blood pressure, urine and growth."
+    },
+    {
+      "week": 21,
+      "stage": "middle",
+      "baby": "The baby is growing and gaining strength. Movements may feel more noticeable, such as gentle kicks or rolls.",
+      "body": "Kicks and rolls may become clearer. Mild ankle swelling, backache or constipation may occur.",
+      "checkups": "Review the anatomy scan report with your clinician. Ask if any follow-up is needed."
+    },
+    {
+      "week": 22,
+      "stage": "middle",
+      "baby": "The baby is developing hearing and may respond to sounds. The lungs are still immature and need more time to develop.",
+      "body": "Movements may feel stronger. Leg cramps, heartburn and back pain are possible.",
+      "checkups": "Complete the anatomy scan if it is still pending. Further scans are only needed for some pregnancies."
+    },
+    {
+      "week": 23,
+      "stage": "middle",
+      "baby": "The baby is gaining weight and practising swallowing and breathing-like movements. These movements help prepare the baby for life after birth.",
+      "body": "You may begin to recognise when your baby is active. Backache, reflux or leg cramps may occur.",
+      "checkups": "Ask when your clinic plans to screen for gestational diabetes, commonly between 24 and 28 weeks."
+    },
+    {
+      "week": 24,
+      "stage": "middle",
+      "baby": "The baby's brain and lungs continue developing. If born this early, the baby would need specialist intensive care.",
+      "body": "You may feel stronger movements, pelvic pressure, heartburn or leg cramps.",
+      "checkups": "Gestational diabetes screening is commonly offered between 24 and 28 weeks. Attend the test arranged by your clinic."
+    },
+    {
+      "week": 25,
+      "stage": "middle",
+      "baby": "The baby is growing and gradually gaining body fat. The brain, lungs and blood vessels continue developing.",
+      "body": "Backache, heartburn, constipation and leg cramps may occur. Mild breathlessness with activity can happen.",
+      "checkups": "Complete gestational diabetes screening if not done. Discuss the result and next steps with your clinician."
+    },
+    {
+      "week": 26,
+      "stage": "middle",
+      "baby": "The baby may open and close the eyes and respond to sounds. The brain and lungs continue to mature.",
+      "body": "You may have sleep discomfort, pelvic or back pain, and occasional practice tightenings.",
+      "checkups": "Review your glucose test result. Extra tests or scans depend on your result and pregnancy history."
+    },
+    {
+      "week": 27,
+      "stage": "middle",
+      "baby": "The baby is gaining weight. The brain and lungs are developing further, and you may recognise a more regular movement pattern.",
+      "body": "Tiredness, heartburn, backache, leg cramps and difficulty sleeping may increase.",
+      "checkups": "Ask about the third-trimester visit schedule and any tests you still need."
+    },
+    {
+      "week": 28,
+      "stage": "late",
+      "baby": "The third trimester begins around now. The brain is growing quickly and the lungs continue maturing. Notice your baby's usual movement pattern.",
+      "body": "Your baby's movements should have a familiar pattern. Heartburn, backache or breathlessness during activity may occur.",
+      "checkups": "Continue third-trimester visits. Discuss how to recognise your baby's usual movements and what to do if they change."
+    },
+    {
+      "week": 29,
+      "stage": "late",
+      "baby": "The baby is gaining fat and muscle. Movements may feel more like rolls and stretches as the baby grows.",
+      "body": "Pelvic pressure, frequent urination, backache and difficulty sleeping may occur.",
+      "checkups": "Your clinician may check blood pressure, urine, baby's growth and your symptoms."
+    },
+    {
+      "week": 30,
+      "stage": "late",
+      "baby": "The brain, lungs and immune system are maturing. The baby may be head-down, bottom-down or sideways; position can still change.",
+      "body": "You may feel pressure in your pelvis, backache, heartburn or swelling in your feet at the end of the day.",
+      "checkups": "Discuss your birth preferences, hospital access and any tests still pending."
+    },
+    {
+      "week": 31,
+      "stage": "late",
+      "baby": "The baby continues to gain weight. The brain and lungs are becoming more mature. Keep noticing the baby's usual movements.",
+      "body": "Frequent urination, backache, pelvic pressure and irregular practice tightenings may occur.",
+      "checkups": "Ask when to come to hospital, what to bring and whom to call if labour starts."
+    },
+    {
+      "week": 32,
+      "stage": "late",
+      "baby": "The baby's bones are developed, but the skull bones remain soft and flexible for birth. The brain and lungs continue maturing.",
+      "body": "You may feel more pelvic pressure and need to pass urine often. Sleep may be uncomfortable.",
+      "checkups": "Your clinician may check blood pressure, urine, baby's growth and position."
+    },
+    {
+      "week": 33,
+      "stage": "late",
+      "baby": "The baby is gaining fat and practising sucking and swallowing. The lungs continue to develop.",
+      "body": "Irregular practice tightenings, heartburn and pelvic pressure may occur.",
+      "checkups": "Continue regular antenatal visits. Make sure you know how to contact the maternity unit."
+    },
+    {
+      "week": 34,
+      "stage": "late",
+      "baby": "The baby continues to gain weight. The brain and lungs are still maturing, even though most major body structures have formed.",
+      "body": "Pelvic heaviness, backache, swollen feet and sleep difficulty may occur.",
+      "checkups": "Discuss your birth plan, transport, support person and hospital admission instructions."
+    },
+    {
+      "week": 35,
+      "stage": "late",
+      "baby": "The baby is getting ready for birth and continues to gain fat. The position of the baby may be checked by your care team.",
+      "body": "You may notice more pelvic pressure, frequent urination, vaginal discharge or irregular tightenings.",
+      "checkups": "Ask whether your hospital recommends a Group B Streptococcus (GBS) test. This is not routine everywhere."
+    },
+    {
+      "week": 36,
+      "stage": "late",
+      "baby": "The baby is approaching term, but the brain and lungs still need time to mature. Your care team may check whether the baby is head-down.",
+      "body": "The baby may feel lower in your pelvis. You may notice more discharge and frequent urination.",
+      "checkups": "Visits may become weekly, depending on your hospital's practice and your health. Your baby's position may be checked."
+    },
+    {
+      "week": 37,
+      "stage": "late",
+      "baby": "Your baby is now early term. Many babies do well if born now, but the brain, lungs and feeding skills continue to mature.",
+      "body": "You may notice signs that labour is approaching, such as regular contractions, waters breaking or a small amount of blood-stained mucus.",
+      "checkups": "Attend your planned review. If there is no medical reason, planned birth before 39 weeks is usually avoided."
+    },
+    {
+      "week": 38,
+      "stage": "late",
+      "baby": "Your baby is early term and continues gaining weight and strength. Keep your hospital contact number and travel plan ready.",
+      "body": "Pelvic pressure, backache and irregular tightenings may continue. Labour can begin at any time.",
+      "checkups": "Keep attending check-ups and keep your hospital contact and transport plan ready."
+    },
+    {
+      "week": 39,
+      "stage": "late",
+      "baby": "Your baby is full term. The lungs, brain and other body systems are more mature and ready for birth in most pregnancies.",
+      "body": "Labour may begin with regular contractions, waters breaking or blood-stained mucus.",
+      "checkups": "Discuss ongoing monitoring and what your care team recommends if labour does not begin."
+    },
+    {
+      "week": 40,
+      "stage": "late",
+      "baby": "This is the estimated due-date week. Many babies are born around this time, but the exact day cannot be predicted.",
+      "body": "Labour may begin. If it has not started, follow your hospital's plan for check-ups and next steps.",
+      "checkups": "Attend your planned due-date review. Your clinician will discuss monitoring and options if pregnancy continues."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "version": "2026-12-01",
+  "requires_clinician_review": true,
+  "translation_reviewed": true,
+  "_todo": "TODO(clinical): no reviewed source text yet for breastfeeding, recovery, nutrition and family-planning information. Add it from a clinician-approved source.",
+  "sections": []
+}

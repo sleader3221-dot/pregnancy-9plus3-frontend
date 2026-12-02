@@ -1,0 +1,27 @@
+{
+  "version": "2026-12-01",
+  "requires_clinician_review": true,
+  "source": "pregnancy_week_by_week.pdf p.2 'Keep your appointments' (common timings)",
+  "_todo": "TODO(clinical): add India-specific ANC and PNC visit timings after clinician review.",
+  "items": [
+    {
+      "code": "first_trimester_screening",
+      "labelKey": "anc_first_trimester_screening",
+      "startGestationDays": 77,
+      "endGestationDays": 97
+    },
+    {
+      "code": "anatomy_scan",
+      "labelKey": "anc_anatomy_scan",
+      "startGestationDays": 126,
+      "endGestationDays": 154
+    },
+    {
+      "code": "gdm_screening",
+      "labelKey": "anc_gdm_screening",
+      "startGestationDays": 168,
+      "endGestationDays": 196
+    }
+  ],
+  "pnc_items": []
+}

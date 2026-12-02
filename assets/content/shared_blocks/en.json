@@ -1,0 +1,74 @@
+{
+  "version": "2026-12-01",
+  "source": "pregnancy_week_by_week.pdf",
+  "requires_clinician_review": true,
+  "translation_reviewed": true,
+  "intro": {
+    "title": "YOUR PREGNANCY, WEEK BY WEEK",
+    "subtitle": "A simple guide for mothers — designed for a pregnancy app",
+    "contents_title": "What you will find each week",
+    "contents": [
+      "How your baby is growing",
+      "Changes you may notice in your body",
+      "Simple food and nutrition tips",
+      "Check-ups, scans and tests to ask about",
+      "Healthy habits and warning signs"
+    ],
+    "how_counted_title": "Important: How pregnancy weeks are counted",
+    "how_counted": "Pregnancy is counted from the first day of your last menstrual period (LMP). This means the first two weeks are usually before conception. Your dates may be adjusted by your healthcare professional after reviewing your menstrual dates or an early scan.",
+    "remember_title": "Please remember",
+    "remember": "Every pregnancy is different. Your baby may reach milestones a little earlier or later. This guide helps you understand common changes; it does not replace advice from your doctor, nurse or midwife."
+  },
+  "blocks": {
+    "food": "Eat regular, balanced meals. Include a protein food, vegetables and fruit each day. Choose well-cooked, freshly prepared food and safe drinking water. Avoid alcohol and tobacco. Do not follow a weight-loss diet during pregnancy.",
+    "healthy_habits": "Take prescribed supplements, stay gently active if your clinician says it is safe, get enough rest and avoid self-medication. Ask your antenatal team about any symptom that worries you.",
+    "warning_signs_pregnancy": "Seek urgent medical advice for vaginal bleeding, severe or ongoing tummy pain, fever (38°C or higher), fainting, chest pain, severe difficulty breathing, severe headache, blurred vision, pain high in the tummy, or sudden swelling of the face or hands. If your waters may have broken, or you have regular painful contractions before 37 weeks, contact the hospital urgently. After you have started feeling your baby regularly, reduced or absent movements need immediate assessment.",
+    "reassurance": "Mild nausea, tiredness, constipation, heartburn, backache or occasional irregular practice tightenings can happen in pregnancy. But if something feels severe, unusual or worrying, contact your healthcare team.",
+    "myths": "A special food cannot guarantee fair skin, a certain baby size or an easy delivery. You do not need to eat twice as much. Routine bed rest is not needed for every pregnancy. Later in pregnancy, baby movements should not be ignored or dismissed as 'less space'. Never try to start labour using castor oil or herbal mixtures.",
+    "movement_early": "At this stage, many mothers do not yet feel regular baby movements. This is usually expected.",
+    "movement_starting": "You may be starting to feel movement. It can be irregular at first, especially in a first pregnancy. Ask your clinician when and how to monitor movements.",
+    "movement_monitor": "Notice your baby's usual movement pattern. If movements become less than usual, stop or change, contact your maternity unit immediately. Do not wait until the next day."
+  },
+  "tips_title": "Helpful tips for every week",
+  "tips": [
+    {
+      "key": "eat_variety",
+      "title": "Eat a variety of foods",
+      "body": "Try to include rice, roti or millets; dal, beans or other protein foods; vegetables; fruit; nuts and seeds. Include iron-rich foods such as green leafy vegetables, pulses and meat if you eat it. Vitamin-C foods such as amla, guava, citrus fruit or tomato help your body absorb iron. Drink safe water."
+    },
+    {
+      "key": "supplements",
+      "title": "Take supplements only as advised",
+      "body": "Folic acid is important before pregnancy and during early pregnancy. Your clinician may also prescribe iron, folic acid, calcium, vitamin D or other supplements. Take the dose advised for you. Do not take extra tablets or herbal products without checking."
+    },
+    {
+      "key": "medicines",
+      "title": "Be careful with medicines",
+      "body": "Check with a doctor or pharmacist before starting or stopping any medicine, painkiller, cream or herbal remedy. Do not stop a regular prescription suddenly without medical advice. Avoid alcohol, tobacco and recreational drugs."
+    },
+    {
+      "key": "moving_safely",
+      "title": "Keep moving safely",
+      "body": "If your pregnancy is uncomplicated and your clinician has not restricted activity, gentle walking, swimming or pregnancy-safe yoga can be helpful. Avoid activities with a high risk of falling, being hit in the abdomen or overheating. Stop and seek advice if you feel unwell."
+    },
+    {
+      "key": "appointments",
+      "title": "Keep your appointments",
+      "body": "Attend the check-ups recommended by your antenatal clinic. Common timings include first-trimester screening around 11–13 weeks plus 6 days, the detailed anatomy scan around 18–22 weeks, and gestational-diabetes screening commonly around 24–28 weeks. Your clinic may use a different schedule based on your needs."
+    },
+    {
+      "key": "vaccines",
+      "title": "Vaccines",
+      "body": "Follow the current pregnancy vaccination schedule advised by your local antenatal clinic and based on vaccines you have already received. In India, your clinic will advise about Td/Tdap and other vaccines according to current guidance. Some live vaccines, such as MMR and varicella, are generally not given during pregnancy."
+    },
+    {
+      "key": "sex_and_rest",
+      "title": "Sex and rest",
+      "body": "Sex is usually safe in an uncomplicated pregnancy. Ask your clinician if you have bleeding, placenta or cervix problems, leaking waters, risk of early labour, or have been told to avoid sex. Rest when you need it and choose a comfortable sleeping position; side-sleeping is often more comfortable later in pregnancy."
+    }
+  ],
+  "labour_signs_title": "Labour signs near the due date",
+  "labour_signs": "Labour may begin with contractions that become regular, stronger and closer together; waters breaking (a gush or trickle); or blood-stained mucus (a 'show'). Follow your hospital's instructions about when to come in. Do not wait at home if you have heavy bleeding, reduced baby movements or severe symptoms.",
+  "clinical_note_title": "Clinical and content note",
+  "clinical_note": "This is general educational content, not a diagnosis or a personalised care plan. Scan and test schedules, vaccination recommendations and supplement doses can vary by country, state, hospital and individual risk. Have an obstetric clinician review all content before publishing. Use current Government of India and local antenatal guidance when implementing the app."
+}

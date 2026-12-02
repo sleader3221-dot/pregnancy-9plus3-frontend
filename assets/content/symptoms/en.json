@@ -1,0 +1,36 @@
+{
+  "version": "2026-12-01",
+  "requires_clinician_review": true,
+  "translation_reviewed": true,
+  "source": "Common symptoms: 'A reassuring reminder' block, pregnancy_week_by_week.pdf. Urgent symptoms: warning_signs codes.",
+  "common": [
+    {
+      "code": "nausea",
+      "text": "Nausea"
+    },
+    {
+      "code": "tiredness",
+      "text": "Tiredness"
+    },
+    {
+      "code": "constipation",
+      "text": "Constipation"
+    },
+    {
+      "code": "heartburn",
+      "text": "Heartburn"
+    },
+    {
+      "code": "backache",
+      "text": "Backache"
+    },
+    {
+      "code": "practice_tightenings",
+      "text": "Occasional irregular practice tightenings"
+    }
+  ],
+  "urgent_list": "pregnancy",
+  "bp_symptom_codes": [
+    "preg_headache_vision"
+  ]
+}
