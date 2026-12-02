@@ -41,7 +41,12 @@ No device: visual check via goldens (home/week24/warning_signs).
 - [x] done
 
 ## Phase 6 — ANC calendar + reminders engine + notifications
-- [ ] done
+Plan: pure reminder_planner (quiet hours 21–07, cap ≤3/day incl. digest, critical channel, stable ids) ·
+NotificationService (flutter_local_notifications, 3 channels, tz, payload deep links, fake for tests) ·
+ReminderSync provider reschedules idempotently on any change · ANC calendar (config windows + editable
+visits, mark done with advice) · Reminders screen (plan, custom, cap/quiet/wellness controls) ·
+permission asked at first need · manifest boot receivers + desugaring · unit + widget tests.
+- [x] done
 
 ## Phase 7 — Wellness logs + charts + BP prompts
 - [ ] done

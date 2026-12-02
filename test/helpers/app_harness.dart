@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart';
@@ -8,6 +10,7 @@ import 'package:pregnancy93/bootstrap.dart';
 import 'package:pregnancy93/core/clock/clock.dart';
 import 'package:pregnancy93/core/content/content_repository.dart';
 import 'package:pregnancy93/core/db/app_database.dart';
+import 'package:pregnancy93/core/notifications/notification_service.dart';
 import 'package:pregnancy93/core/router/app_router.dart';
 import 'package:pregnancy93/core/security/key_store.dart';
 import 'package:pregnancy93/core/widgets/phone_caller.dart';
@@ -32,12 +35,19 @@ Future<ContentCatalog> testCatalog() async =>
 
 /// A running app on an in-memory database with a fixed clock.
 class TestApp {
-  TestApp._(this.db, this.clock, this.caller, this.container);
+  TestApp._(
+    this.db,
+    this.clock,
+    this.caller,
+    this.container,
+    this.notifications,
+  );
 
   final AppDatabase db;
   final FixedClock clock;
   final FakePhoneCaller caller;
   final ProviderContainer container;
+  final FakeNotificationService notifications;
 
   static final defaultNow = DateTime(2026, 12, 2, 10);
 
@@ -52,6 +62,7 @@ class TestApp {
     final clock = FixedClock(now ?? defaultNow);
     final db = AppDatabase.memory();
     final caller = FakePhoneCaller();
+    final notifications = FakeNotificationService();
     final catalog = await testCatalog();
     final overrides = await tester.runAsync(() async {
       if (seedDemo) await DemoSeeder(db, clock).seedMother();
@@ -60,6 +71,7 @@ class TestApp {
         db: db,
         catalog: catalog,
         secrets: MemorySecretStore(),
+        notifications: notifications,
         clock: clock,
       );
     });
@@ -86,10 +98,44 @@ class TestApp {
       container.dispose();
       await tester.runAsync(db.close);
     });
-    return TestApp._(db, clock, caller, container);
+    return TestApp._(db, clock, caller, container, notifications);
   }
 
   void go(String location) => container.read(appRouterProvider).go(location);
+}
+
+/// Runs a database write started from the test body. Writes that notify
+/// stream listeners need the fake-async zone pumped while they complete, so
+/// `tester.runAsync` alone would deadlock.
+Future<T> write<T>(WidgetTester tester, Future<T> Function() action) async {
+  final future = action();
+  var done = false;
+  T? result;
+  Object? error;
+  StackTrace? stack;
+  unawaited(
+    future.then(
+      (v) {
+        result = v;
+        done = true;
+      },
+      onError: (Object e, StackTrace s) {
+        error = e;
+        stack = s;
+        done = true;
+      },
+    ),
+  );
+  for (var i = 0; i < 200 && !done; i++) {
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 10)),
+    );
+    await tester.pump();
+  }
+  if (error != null) Error.throwWithStackTrace(error!, stack!);
+  if (!done) throw StateError('database write did not complete');
+  await settle(tester);
+  return result as T;
 }
 
 /// Lets drift streams deliver, then settles animations.

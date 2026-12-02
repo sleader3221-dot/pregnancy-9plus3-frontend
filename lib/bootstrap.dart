@@ -1,4 +1,5 @@
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/misc.dart';
 
 import 'core/clock/clock.dart';
@@ -6,6 +7,9 @@ import 'core/config/build_config.dart';
 import 'core/content/content_repository.dart';
 import 'core/db/app_database.dart';
 import 'core/db/providers.dart';
+import 'core/l10n/gen/app_localizations.dart';
+import 'core/notifications/notification_service.dart';
+import 'core/notifications/reminder_sync.dart';
 import 'core/security/key_store.dart';
 import 'core/security/security_providers.dart';
 import 'core/state/app_state.dart';
@@ -30,9 +34,13 @@ Future<List<Override>> appOverrides({
   required AppDatabase db,
   required ContentCatalog catalog,
   required SecretStore secrets,
+  NotificationService? notifications,
   Clock clock = const SystemClock(),
 }) async {
   return [
+    notificationServiceProvider.overrideWithValue(
+      notifications ?? FakeNotificationService(),
+    ),
     clockProvider.overrideWithValue(clock),
     databaseProvider.overrideWithValue(db),
     contentCatalogProvider.overrideWithValue(catalog),
@@ -54,5 +62,22 @@ Future<List<Override>> bootstrap() async {
   final db = openEncryptedDatabase(await databaseFile(), key);
   final catalog = await ContentCatalog.load(rootBundle);
   if (BuildConfig.demoBuild) await DemoSeeder(db, clock).seedIfEmpty();
-  return appOverrides(db: db, catalog: catalog, secrets: secrets);
+  final language = await SettingsRepository(db).get('language') ?? 'en';
+  final l10n = lookupAppLocalizations(Locale(language));
+  final notifications = LocalNotificationService();
+  await notifications.init(
+    channels: ChannelNames(
+      critical: l10n.channelCritical,
+      care: l10n.channelCare,
+      wellness: l10n.channelWellness,
+    ),
+    onTap: (route) => pendingNotificationRoute.value = route,
+  );
+  pendingNotificationRoute.value = await notifications.launchRoute();
+  return appOverrides(
+    db: db,
+    catalog: catalog,
+    secrets: secrets,
+    notifications: notifications,
+  );
 }

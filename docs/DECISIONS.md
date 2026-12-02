@@ -25,3 +25,10 @@
     completed-weeks convention; flagged in CLINICAL_REVIEW.md for confirmation.
 11. **"After 42w 0d"** is implemented as GA ≥ 294 days (the card shows from 42w 0d — the safer reading).
 12. **Seizures** added to the pregnancy warning list from SPEC 8.2 / deck slide 12 (not on PDF p.43).
+13. **No permission_handler** — `flutter_local_notifications` requests POST_NOTIFICATIONS itself; one fewer plugin.
+14. **Inexact alarms only** — the spec's permission list excludes SCHEDULE_EXACT_ALARM, so the optional
+    "exact time" mode is not offered; all reminders use `inexactAllowWhileIdle`.
+15. **Daily cap = digest included** — with N > cap non-critical reminders on a day, (cap − 1) are sent
+    individually and the rest merge into one digest, so the day never exceeds the cap.
+16. **Reboot** — flutter_local_notifications re-registers scheduled alarms on BOOT_COMPLETED; the app also
+    reschedules idempotently on every start (stable ids from FNV-1a hashes of reminder keys).

@@ -604,4 +604,202 @@ class AppLocalizationsHi extends AppLocalizations {
   String factLine(String text) {
     return 'Fact: $text';
   }
+
+  @override
+  String get channelCritical => 'Urgent follow-ups';
+
+  @override
+  String get channelCare => 'Visits and vaccines';
+
+  @override
+  String get channelWellness => 'Daily check-ins';
+
+  @override
+  String get notifVisitTitle => 'Visit tomorrow';
+
+  @override
+  String notifVisitBody(String visit) {
+    return '$visit is tomorrow.';
+  }
+
+  @override
+  String get notifVaccineDueTitle => 'Vaccine due';
+
+  @override
+  String notifVaccineDueBody(String vaccine) {
+    return '$vaccine is due. Your vaccination card is the official record.';
+  }
+
+  @override
+  String get notifVaccineOverdueTitle => 'Vaccine overdue';
+
+  @override
+  String notifVaccineOverdueBody(String vaccine) {
+    return '$vaccine is overdue. Ask your health worker.';
+  }
+
+  @override
+  String get notifWellnessTitle => 'Daily check-in';
+
+  @override
+  String get notifWellnessBody =>
+      'How are you today? Log water, mood and rest.';
+
+  @override
+  String get notifCustomTitle => 'Reminder';
+
+  @override
+  String get notifWarningTitle => 'Follow-up on a warning sign';
+
+  @override
+  String get notifWarningBody =>
+      'You recorded a warning sign. If you have not been seen yet, go to the hospital or call now.';
+
+  @override
+  String notifDigestTitle(int count) {
+    return '$count more reminders today';
+  }
+
+  @override
+  String get permissionTitle => 'Allow reminders?';
+
+  @override
+  String get permissionBody =>
+      '9+3 Care can remind you about visits, vaccines and check-ins. Reminders are created on this phone only. You can change how many you get at any time.';
+
+  @override
+  String get permissionAllow => 'Allow';
+
+  @override
+  String get permissionNotNow => 'Not now';
+
+  @override
+  String get notificationsOff =>
+      'Notifications are off. Reminders will not appear.';
+
+  @override
+  String get turnOn => 'Turn on';
+
+  @override
+  String get ancTitle => 'Visits & checks';
+
+  @override
+  String get ancSuggested => 'Common check timings';
+
+  @override
+  String get ancSuggestedBody =>
+      'From your due date. Your clinic may use a different schedule based on your needs.';
+
+  @override
+  String ancWindow(String start, String end) {
+    return '$start – $end';
+  }
+
+  @override
+  String get ancAddToVisits => 'Add to my visits';
+
+  @override
+  String get ancMyVisits => 'My visits';
+
+  @override
+  String get ancNoVisits =>
+      'No visits yet. Add the dates your clinic gives you.';
+
+  @override
+  String get ancAddVisit => 'Add visit';
+
+  @override
+  String get ancEditVisit => 'Edit visit';
+
+  @override
+  String get ancVisitDate => 'Date';
+
+  @override
+  String get ancVisitType => 'Type';
+
+  @override
+  String get ancNotes => 'Notes (optional)';
+
+  @override
+  String get ancMarkDone => 'Mark as done';
+
+  @override
+  String get ancClinicianAdvice => 'What your clinician advised (optional)';
+
+  @override
+  String ancDone(String date) {
+    return 'Done on $date';
+  }
+
+  @override
+  String get ancUpcoming => 'Upcoming';
+
+  @override
+  String get ancPast => 'Past';
+
+  @override
+  String get ancWindowPassed => 'Window passed';
+
+  @override
+  String get ancWindowNow => 'Now';
+
+  @override
+  String get ancWindowLater => 'Later';
+
+  @override
+  String get remindersUpcoming => 'Coming up';
+
+  @override
+  String get remindersNone => 'No reminders planned.';
+
+  @override
+  String get remindersAdd => 'Add my own reminder';
+
+  @override
+  String get reminderNote => 'What to remind you about';
+
+  @override
+  String get reminderDateTime => 'Date and time';
+
+  @override
+  String get reminderPriority => 'Priority';
+
+  @override
+  String get priorityCritical => 'Important';
+
+  @override
+  String get priorityNormal => 'Normal';
+
+  @override
+  String get priorityLow => 'Low';
+
+  @override
+  String get remindersMine => 'My reminders';
+
+  @override
+  String get remindersSettings => 'How many reminders';
+
+  @override
+  String get wellnessRemindersToggle => 'Daily check-in reminders';
+
+  @override
+  String dailyCapLabel(int count) {
+    return 'At most $count reminders a day (others are combined)';
+  }
+
+  @override
+  String get quietHours => 'Quiet hours';
+
+  @override
+  String quietHoursValue(String start, String end) {
+    return '$start – $end';
+  }
+
+  @override
+  String get quietHoursHelp =>
+      'No reminders appear during quiet hours. They wait until the morning.';
+
+  @override
+  String get remindersConsentOff =>
+      'You have not allowed reminders. You can allow them in the Privacy centre.';
 }

@@ -331,5 +331,125 @@
         "type": "String"
       }
     }
-  }
+  },
+  "channelCritical": "Urgent follow-ups",
+  "channelCare": "Visits and vaccines",
+  "channelWellness": "Daily check-ins",
+  "notifVisitTitle": "Visit tomorrow",
+  "notifVisitBody": "{visit} is tomorrow.",
+  "@notifVisitBody": {
+    "placeholders": {
+      "visit": {
+        "type": "String"
+      }
+    }
+  },
+  "notifVaccineDueTitle": "Vaccine due",
+  "notifVaccineDueBody": "{vaccine} is due. Your vaccination card is the official record.",
+  "@notifVaccineDueBody": {
+    "placeholders": {
+      "vaccine": {
+        "type": "String"
+      }
+    }
+  },
+  "notifVaccineOverdueTitle": "Vaccine overdue",
+  "notifVaccineOverdueBody": "{vaccine} is overdue. Ask your health worker.",
+  "@notifVaccineOverdueBody": {
+    "placeholders": {
+      "vaccine": {
+        "type": "String"
+      }
+    }
+  },
+  "notifWellnessTitle": "Daily check-in",
+  "notifWellnessBody": "How are you today? Log water, mood and rest.",
+  "notifCustomTitle": "Reminder",
+  "notifWarningTitle": "Follow-up on a warning sign",
+  "notifWarningBody": "You recorded a warning sign. If you have not been seen yet, go to the hospital or call now.",
+  "notifDigestTitle": "{count} more reminders today",
+  "@notifDigestTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "permissionTitle": "Allow reminders?",
+  "permissionBody": "9+3 Care can remind you about visits, vaccines and check-ins. Reminders are created on this phone only. You can change how many you get at any time.",
+  "permissionAllow": "Allow",
+  "permissionNotNow": "Not now",
+  "notificationsOff": "Notifications are off. Reminders will not appear.",
+  "turnOn": "Turn on",
+  "ancTitle": "Visits & checks",
+  "ancSuggested": "Common check timings",
+  "ancSuggestedBody": "From your due date. Your clinic may use a different schedule based on your needs.",
+  "ancWindow": "{start} – {end}",
+  "@ancWindow": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "ancAddToVisits": "Add to my visits",
+  "ancMyVisits": "My visits",
+  "ancNoVisits": "No visits yet. Add the dates your clinic gives you.",
+  "ancAddVisit": "Add visit",
+  "ancEditVisit": "Edit visit",
+  "ancVisitDate": "Date",
+  "ancVisitType": "Type",
+  "ancNotes": "Notes (optional)",
+  "ancMarkDone": "Mark as done",
+  "ancClinicianAdvice": "What your clinician advised (optional)",
+  "ancDone": "Done on {date}",
+  "@ancDone": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ancUpcoming": "Upcoming",
+  "ancPast": "Past",
+  "ancWindowPassed": "Window passed",
+  "ancWindowNow": "Now",
+  "ancWindowLater": "Later",
+  "remindersUpcoming": "Coming up",
+  "remindersNone": "No reminders planned.",
+  "remindersAdd": "Add my own reminder",
+  "reminderNote": "What to remind you about",
+  "reminderDateTime": "Date and time",
+  "reminderPriority": "Priority",
+  "priorityCritical": "Important",
+  "priorityNormal": "Normal",
+  "priorityLow": "Low",
+  "remindersMine": "My reminders",
+  "remindersSettings": "How many reminders",
+  "wellnessRemindersToggle": "Daily check-in reminders",
+  "dailyCapLabel": "At most {count} reminders a day (others are combined)",
+  "@dailyCapLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quietHours": "Quiet hours",
+  "quietHoursValue": "{start} – {end}",
+  "@quietHoursValue": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "quietHoursHelp": "No reminders appear during quiet hours. They wait until the morning.",
+  "remindersConsentOff": "You have not allowed reminders. You can allow them in the Privacy centre."
 }

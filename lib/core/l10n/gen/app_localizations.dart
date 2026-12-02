@@ -1091,6 +1091,354 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Fact: {text}'**
   String factLine(String text);
+
+  /// No description provided for @channelCritical.
+  ///
+  /// In en, this message translates to:
+  /// **'Urgent follow-ups'**
+  String get channelCritical;
+
+  /// No description provided for @channelCare.
+  ///
+  /// In en, this message translates to:
+  /// **'Visits and vaccines'**
+  String get channelCare;
+
+  /// No description provided for @channelWellness.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily check-ins'**
+  String get channelWellness;
+
+  /// No description provided for @notifVisitTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Visit tomorrow'**
+  String get notifVisitTitle;
+
+  /// No description provided for @notifVisitBody.
+  ///
+  /// In en, this message translates to:
+  /// **'{visit} is tomorrow.'**
+  String notifVisitBody(String visit);
+
+  /// No description provided for @notifVaccineDueTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Vaccine due'**
+  String get notifVaccineDueTitle;
+
+  /// No description provided for @notifVaccineDueBody.
+  ///
+  /// In en, this message translates to:
+  /// **'{vaccine} is due. Your vaccination card is the official record.'**
+  String notifVaccineDueBody(String vaccine);
+
+  /// No description provided for @notifVaccineOverdueTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Vaccine overdue'**
+  String get notifVaccineOverdueTitle;
+
+  /// No description provided for @notifVaccineOverdueBody.
+  ///
+  /// In en, this message translates to:
+  /// **'{vaccine} is overdue. Ask your health worker.'**
+  String notifVaccineOverdueBody(String vaccine);
+
+  /// No description provided for @notifWellnessTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily check-in'**
+  String get notifWellnessTitle;
+
+  /// No description provided for @notifWellnessBody.
+  ///
+  /// In en, this message translates to:
+  /// **'How are you today? Log water, mood and rest.'**
+  String get notifWellnessBody;
+
+  /// No description provided for @notifCustomTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminder'**
+  String get notifCustomTitle;
+
+  /// No description provided for @notifWarningTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Follow-up on a warning sign'**
+  String get notifWarningTitle;
+
+  /// No description provided for @notifWarningBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You recorded a warning sign. If you have not been seen yet, go to the hospital or call now.'**
+  String get notifWarningBody;
+
+  /// No description provided for @notifDigestTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} more reminders today'**
+  String notifDigestTitle(int count);
+
+  /// No description provided for @permissionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow reminders?'**
+  String get permissionTitle;
+
+  /// No description provided for @permissionBody.
+  ///
+  /// In en, this message translates to:
+  /// **'9+3 Care can remind you about visits, vaccines and check-ins. Reminders are created on this phone only. You can change how many you get at any time.'**
+  String get permissionBody;
+
+  /// No description provided for @permissionAllow.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow'**
+  String get permissionAllow;
+
+  /// No description provided for @permissionNotNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Not now'**
+  String get permissionNotNow;
+
+  /// No description provided for @notificationsOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are off. Reminders will not appear.'**
+  String get notificationsOff;
+
+  /// No description provided for @turnOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on'**
+  String get turnOn;
+
+  /// No description provided for @ancTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Visits & checks'**
+  String get ancTitle;
+
+  /// No description provided for @ancSuggested.
+  ///
+  /// In en, this message translates to:
+  /// **'Common check timings'**
+  String get ancSuggested;
+
+  /// No description provided for @ancSuggestedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'From your due date. Your clinic may use a different schedule based on your needs.'**
+  String get ancSuggestedBody;
+
+  /// No description provided for @ancWindow.
+  ///
+  /// In en, this message translates to:
+  /// **'{start} – {end}'**
+  String ancWindow(String start, String end);
+
+  /// No description provided for @ancAddToVisits.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to my visits'**
+  String get ancAddToVisits;
+
+  /// No description provided for @ancMyVisits.
+  ///
+  /// In en, this message translates to:
+  /// **'My visits'**
+  String get ancMyVisits;
+
+  /// No description provided for @ancNoVisits.
+  ///
+  /// In en, this message translates to:
+  /// **'No visits yet. Add the dates your clinic gives you.'**
+  String get ancNoVisits;
+
+  /// No description provided for @ancAddVisit.
+  ///
+  /// In en, this message translates to:
+  /// **'Add visit'**
+  String get ancAddVisit;
+
+  /// No description provided for @ancEditVisit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit visit'**
+  String get ancEditVisit;
+
+  /// No description provided for @ancVisitDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Date'**
+  String get ancVisitDate;
+
+  /// No description provided for @ancVisitType.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get ancVisitType;
+
+  /// No description provided for @ancNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes (optional)'**
+  String get ancNotes;
+
+  /// No description provided for @ancMarkDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as done'**
+  String get ancMarkDone;
+
+  /// No description provided for @ancClinicianAdvice.
+  ///
+  /// In en, this message translates to:
+  /// **'What your clinician advised (optional)'**
+  String get ancClinicianAdvice;
+
+  /// No description provided for @ancDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done on {date}'**
+  String ancDone(String date);
+
+  /// No description provided for @ancUpcoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming'**
+  String get ancUpcoming;
+
+  /// No description provided for @ancPast.
+  ///
+  /// In en, this message translates to:
+  /// **'Past'**
+  String get ancPast;
+
+  /// No description provided for @ancWindowPassed.
+  ///
+  /// In en, this message translates to:
+  /// **'Window passed'**
+  String get ancWindowPassed;
+
+  /// No description provided for @ancWindowNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Now'**
+  String get ancWindowNow;
+
+  /// No description provided for @ancWindowLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Later'**
+  String get ancWindowLater;
+
+  /// No description provided for @remindersUpcoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming up'**
+  String get remindersUpcoming;
+
+  /// No description provided for @remindersNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No reminders planned.'**
+  String get remindersNone;
+
+  /// No description provided for @remindersAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add my own reminder'**
+  String get remindersAdd;
+
+  /// No description provided for @reminderNote.
+  ///
+  /// In en, this message translates to:
+  /// **'What to remind you about'**
+  String get reminderNote;
+
+  /// No description provided for @reminderDateTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Date and time'**
+  String get reminderDateTime;
+
+  /// No description provided for @reminderPriority.
+  ///
+  /// In en, this message translates to:
+  /// **'Priority'**
+  String get reminderPriority;
+
+  /// No description provided for @priorityCritical.
+  ///
+  /// In en, this message translates to:
+  /// **'Important'**
+  String get priorityCritical;
+
+  /// No description provided for @priorityNormal.
+  ///
+  /// In en, this message translates to:
+  /// **'Normal'**
+  String get priorityNormal;
+
+  /// No description provided for @priorityLow.
+  ///
+  /// In en, this message translates to:
+  /// **'Low'**
+  String get priorityLow;
+
+  /// No description provided for @remindersMine.
+  ///
+  /// In en, this message translates to:
+  /// **'My reminders'**
+  String get remindersMine;
+
+  /// No description provided for @remindersSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'How many reminders'**
+  String get remindersSettings;
+
+  /// No description provided for @wellnessRemindersToggle.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily check-in reminders'**
+  String get wellnessRemindersToggle;
+
+  /// No description provided for @dailyCapLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'At most {count} reminders a day (others are combined)'**
+  String dailyCapLabel(int count);
+
+  /// No description provided for @quietHours.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet hours'**
+  String get quietHours;
+
+  /// No description provided for @quietHoursValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{start} – {end}'**
+  String quietHoursValue(String start, String end);
+
+  /// No description provided for @quietHoursHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'No reminders appear during quiet hours. They wait until the morning.'**
+  String get quietHoursHelp;
+
+  /// No description provided for @remindersConsentOff.
+  ///
+  /// In en, this message translates to:
+  /// **'You have not allowed reminders. You can allow them in the Privacy centre.'**
+  String get remindersConsentOff;
 }
 
 class _AppLocalizationsDelegate
